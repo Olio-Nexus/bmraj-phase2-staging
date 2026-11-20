@@ -2,10 +2,10 @@ export const ProductWithCategories = [
     {
       id: 0,
       name: "Drums & Barrels",
-      productCount: 19,
+      productCount: 16,
       icon: "drums",
       description:
-        "For over two decades, BMRaj has been a leader in plastic manufacturing, partnering with global brands.",
+        "For over two decades, BMRAJ has been a leader in plastic manufacturing, partnering with global brands.",
       image: "/product-image/barrels-drums-01.png",
       slug: 'drums-and-barrels',
       sections: [
@@ -18,17 +18,18 @@ export const ProductWithCategories = [
             { name: "45-50 LTR Drum", slug: "45-50-ltr-drum" },
             { name: "50-55 LTR Drum", slug: "50-55-ltr-drum" },
             { name: "60-65 LTR Drum", slug: "60-65-ltr-drum" },
-            { name: "Full Open Top Drums", slug: "open-top-drums" },
+            { name: "210 LTR Drum", slug: "plastic-barrels-drums", href: "/drums-and-barrels/barrels/plastic-barrels-drums" },
           ],
         },
         {
           title: "Wide/Narrow Mouth Drum",
           slug: "wide-narrow-drum",
           products: [
-            { name: "50 LTR Wide Mouth (6 & 8 Inch)", slug: "50-ltr-wide-mouth-6-inch-8-inch" },
+            { name: "50 LTR Wide Mouth", slug: "50-ltr-wide-mouth-6-inch-8-inch" },
             { name: "50 LTR Narrow Mouth (2\" & 1\")", slug: "50-ltr-narrow-mouth-2-inch-1-inch" },
             { name: "100 LTR Wide Mouth", slug: "100-ltr-wide-mouth" },
-            { name: "50 LTR Narrow Mouth Drums", slug: "50-ltr-narrow-mouth-drums" },
+            // Removed per client request — duplicate of "50 LTR Narrow Mouth (2" & 1")".
+            // { name: "50 LTR Narrow Mouth Drums", slug: "50-ltr-narrow-mouth-drums" },
           ],
         },
         {
@@ -53,10 +54,8 @@ export const ProductWithCategories = [
           slug: "barrels",
           products: [
             { name: "Liner Type Drum", slug: "liner-type-drum" },
-            { name: "210 LTR Full Open Top", slug: "210-ltr-full-open-top-barrel" },
             { name: "210 LTR Straight Body - L Ring C Type", slug: "210-ltr-straight-body-l-ring-c-type-barrel" },
             { name: "L-Ring Type Drums (210, 235, 250 LTR)", slug: "l-ring-type-barrels" },
-            { name: "Plastic Barrels & Drums", slug: "plastic-barrels-drums" },
           ],
         },
       ],
@@ -144,7 +143,7 @@ export const ProductWithCategories = [
     {
       id: 3,
       name: "Small Bottles & Containers",
-      productCount: 8,
+      productCount: 6,
       icon: "bottles",
       description: "Small bottles and containers for various packaging needs.",
       image: "/product-image/Small-bottles-containers-01.png",
@@ -163,8 +162,9 @@ export const ProductWithCategories = [
           slug: "multipurpose-containers",
           products: [
             { name: "Pesticides & Insecticides Bottles", slug: "pesticides-insecticides-bottles" },
-            { name: "Thinner & Cosmetics Bottles", slug: "thinner-cosmetics-bottles" },
-            { name: "Chemical & Laboratory Bottles", slug: "chemical-laboratory-bottles" },
+            // Removed per client request — duplicates/unwanted page.
+            // { name: "Thinner & Cosmetics Bottles", slug: "thinner-cosmetics-bottles" },
+            // { name: "Chemical & Laboratory Bottles", slug: "chemical-laboratory-bottles" },
           ],
         },
         {
@@ -191,7 +191,8 @@ export const ProductWithCategories = [
           title: "PET Bottles",
           slug: "pet-bottles",
           products: [
-            { name: "Pesticides Bottles (100 ML – 1 LTR)", slug: "pesticides-bottles-100ml-250ml-500ml-1ltr" },
+            // Removed per client request — duplicates/unwanted page.
+            // { name: "Pesticides Bottles (100 ML – 1 LTR)", slug: "pesticides-bottles-100ml-250ml-500ml-1ltr" },
             { name: "1 LTR Oil Jar", slug: "1-ltr-oil-jar" },
           ],
         },
@@ -203,6 +204,7 @@ export const ProductWithCategories = [
             { name: "1 LTR Preform for Oil Bottle", slug: "1-ltr-preform-oil-bottle" },
             { name: "ROPP Preform 90 ml", slug: "ropp-preform-90-ml" },
             { name: "ROPP Preform 180 ml", slug: "ropp-preform-180-ml" },
+            { name: "Fridge Bottle Preform", slug: "1-ltr-preform-fridge-bottles" },
           ],
         },
       ],
@@ -253,6 +255,25 @@ export const ProductWithCategories = [
     },
     {
       id: 7,
+      name: "Pharma",
+      productCount: 1,
+      icon: "buckets",
+      description: "Heavy-duty HDPE storage container for bulk pharmaceutical packaging.",
+      image: "/product-details/medipack/medipack3-removebg.png",
+      slug: "pharma",
+      skipSectionSlug: true,
+      sections: [
+        {
+          title: "Pharma Storage",
+          slug: "pharma-storage",
+          products: [
+            { name: "Medipack", slug: "medipack" },
+          ],
+        },
+      ],
+    },
+    {
+      id: 8,
       name: "Cosmetic Caps",
       productCount: 3,
       icon: "molding",
@@ -273,9 +294,9 @@ export const ProductWithCategories = [
       ],
     },
     {
-      id: 8,
+      id: 9,
       name: "Blow Molding Accessories",
-      productCount: 11,
+      productCount: 10,
       icon: "molding",
       description: "Complete range of blow molding accessories.",
       image: "/product-image/Blow-moulding-accesories-01.png",
@@ -286,16 +307,17 @@ export const ProductWithCategories = [
           title: "Caps & Plugs",
           slug: "caps-plugs",
           products: [
-            { name: "Mouser & Inner Plugs", slug: "mouser-inner-plugs" },
+            { name: "Mouser Caps & Inner Plugs", slug: "mouser-inner-plugs" },
             { name: "Bottle Caps & Inner Plugs", slug: "bottle-caps-inner-plugs" },
             { name: "6-Inch Caps & Inner Plugs", slug: "6-inch-caps-inner-plugs" },
             { name: "10-Inch Caps & Clamps", slug: "10-inch-caps-clamps" },
-            { name: "2-Inch Caps & Inner Plugs", slug: "2-inch-caps-inner-plugs" },
+            // Archived per client request.
+            // { name: "2-Inch Caps & Inner Plugs", slug: "2-inch-caps-inner-plugs" },
             { name: "14-Inch Caps", slug: "14-inch-caps" },
             { name: "38mm Oil Cap", slug: "38mm-oil-cap" },
             { name: "Spout Flower Set", slug: "spout-flower-set" },
             { name: "Agro Bottle Cap", slug: "agro-bottle-cap" },
-            { name: "Flip Top Cap", slug: "flip-top-cap" },
+            { name: "210 Litre Drum Bung", slug: "bunks-210-litre-cap" },
           ],
         },
         {

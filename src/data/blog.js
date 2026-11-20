@@ -259,7 +259,6 @@ export const blogPosts = [
     id: 4,
     slug: 'complete-industrial-guide-to-full-open-top-hdpe-drums',
     title: 'Complete Industrial Guide to Full Open Top HDPE Drums',
-    // TODO: replace with a real Full Open Top Drum image when available.
     imageUrl: '/thumnail/full-open--top.jpg',
     altText: 'Full Open Top HDPE drums in an industrial warehouse',
     excerpt:

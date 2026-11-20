@@ -66,7 +66,7 @@ export const productListingData = {
         }
       ],
       relatedProducts: [
-        { name: 'Wide/Narrow Mouth Drum', slug: 'wide-narrow-mouth-drum' },
+        { name: 'Wide/Narrow Mouth Drum', slug: 'wide-narrow-drum' },
         { name: 'Rocket Drums', slug: 'rocket-drums' },
         { name: 'Oil & Grease Containers', slug: 'oil-grease-containers' },
         { name: 'Barrels', slug: 'barrels' }
@@ -128,7 +128,7 @@ export const productListingData = {
       products: [
         {
           id: 1,
-          title: '50 LTR WIDE MOUTH (6 INCH & 8 INCH)',
+          title: '50 LTR WIDE MOUTH',
           slug: '50-ltr-wide-mouth-6-inch-8-inch',
           imageUrl: '/listing/wide-narrow-drum/50-ltr-wide-mouth-6-inch-8-inch.png',
           capacity: '50 Liters',
@@ -152,15 +152,6 @@ export const productListingData = {
           capacity: '100 Liters',
           material: '',
           features: ['Wide Opening', 'Easy Filling', 'UN Certified']
-        },
-        {
-          id: 4,
-          title: '50 LTR NARROW MOUTH DRUMS',
-          slug: '50-ltr-narrow-mouth-drums',
-          imageUrl: '/listing/containers-for-lubricants/50-ltr-narrow-mouth-drums.png',
-          capacity: '50 Liters',
-          material: 'HDPE',
-          features: ['Narrow Mouth', 'Chemical Resistant', 'UN Certified']
         }
       ],
       relatedProducts: [
@@ -223,7 +214,7 @@ export const productListingData = {
           id: 1,
           title: '50 LTR ROCKET DRUM WITHOUT RIB',
           slug: '50-ltr-rocket-drum-without-rib',
-          imageUrl: '/listing/rocket-drums/50-ltr-rocket-drum-without-rib.png',
+          imageUrl: '/listing/rocket-drums/50-ltr-rocket-drum-with-rib.png',
           capacity: '50 Liters',
           material: 'HDPE',
           features: ['Lightweight', 'Easy Handling', 'Chemical Resistant']
@@ -232,7 +223,7 @@ export const productListingData = {
           id: 2,
           title: '50 LTR ROCKET DRUM WITH RIB',
           slug: '50-ltr-rocket-drum-with-rib',
-          imageUrl: '/listing/rocket-drums/50-ltr-rocket-drum-with-rib.png',
+          imageUrl: '/listing/rocket-drums/50-ltr-rocket-drum-without-rib.png',
           capacity: '50 Liters',
           material: 'HDPE',
           features: ['Extra Rigidity', 'Stackable', 'UN Certified']
@@ -390,15 +381,6 @@ export const productListingData = {
         },
         {
           id: 2,
-          title: '210 LTR FULL OPEN TOP',
-          slug: '210-ltr-full-open-top-barrel',
-          imageUrl: '/listing/barrels/210-ltr-full-open-top.png',
-          capacity: '210 Liters',
-          material: 'HDPE',
-          features: ['Full Open Top', 'Easy Access', 'UN Certified']
-        },
-        {
-          id: 3,
           title: '210 LTR STRAIGHT BODY - L RING C TYPE',
           slug: '210-ltr-straight-body-l-ring-c-type-barrel',
           imageUrl: '/listing/barrels/210-ltr-straight-body-l-ring-c-type.png',
@@ -407,7 +389,7 @@ export const productListingData = {
           features: ['L Ring Design', 'Straight Body', 'UN Certified']
         },
         {
-          id: 4,
+          id: 3,
           title: 'L-Ring Type Drums (210 LTR, 235 LTR, 250 LTR)',
           slug: 'l-ring-type-barrels',
           imageUrl: '/listing/barrels/210-ltr-l-ring-type-drum.png',
@@ -416,8 +398,8 @@ export const productListingData = {
           features: ['Multiple Capacities', 'L Ring Design', 'UN Certified']
         },
         {
-          id: 5,
-          title: 'Plastic Barrels & Drums',
+          id: 4,
+          title: '210 LTR Drum',
           slug: 'plastic-barrels-drums',
           imageUrl: '/listing/containers-for-lubricants/plastic-barrels-drums.png',
           capacity: '60-210 Liters',
@@ -839,24 +821,25 @@ export const productListingData = {
           material: 'HDPE',
           features: ['Chemical Resistant', 'Leak-Proof', 'Secure Sealing']
         },
-        {
-          id: 2,
-          title: 'Thinner & Cosmetics Bottles',
-          slug: 'thinner-cosmetics-bottles',
-          imageUrl: '/listing/multipurpose-containers/thinner-cosmetics-bottles.png',
-          capacity: 'Various',
-          material: 'HDPE',
-          features: ['Chemical Resistant', 'Durable', 'Easy Handling']
-        },
-        {
-          id: 3,
-          title: 'Chemical & Laboratory Bottles',
-          slug: 'chemical-laboratory-bottles',
-          imageUrl: '/listing/multipurpose-containers/agro-chemical-bottles.png',
-          capacity: 'Various',
-          material: 'HDPE',
-          features: ['Chemical Resistant', 'Precision Sealing', 'Laboratory Grade']
-        }
+        // Removed per client request — duplicate/unwanted pages.
+        // {
+        //   id: 2,
+        //   title: 'Thinner & Cosmetics Bottles',
+        //   slug: 'thinner-cosmetics-bottles',
+        //   imageUrl: '/listing/multipurpose-containers/thinner-cosmetics-bottles.png',
+        //   capacity: 'Various',
+        //   material: 'HDPE',
+        //   features: ['Chemical Resistant', 'Durable', 'Easy Handling']
+        // },
+        // {
+        //   id: 3,
+        //   title: 'Chemical & Laboratory Bottles',
+        //   slug: 'chemical-laboratory-bottles',
+        //   imageUrl: '/listing/multipurpose-containers/agro-chemical-bottles.png',
+        //   capacity: 'Various',
+        //   material: 'HDPE',
+        //   features: ['Chemical Resistant', 'Precision Sealing', 'Laboratory Grade']
+        // }
       ],
       relatedProducts: [
         { name: 'Small Bottles (HDPE / PET)', slug: 'small-bottles' },
@@ -1007,15 +990,16 @@ export const productListingData = {
       title: 'PET Bottles',
       description: 'BMRAJ PET Bottles combine clarity, durability, and precision for diverse packaging applications. Manufactured from virgin Polyethylene Terephthalate (PET) through advanced blow molding, these bottles deliver high transparency, impact resistance, and sealing performance across food, chemical, and agro-industrial sectors.',
       products: [
-        {
-          id: 1,
-          title: 'Pesticides Bottles (100 ML – 250 ML – 500 ML – 1 LTR)',
-          slug: 'pesticides-bottles-100ml-250ml-500ml-1ltr',
-          imageUrl: '/listing/pet-bottles/pesticides-bottles.png',
-          capacity: '100 ML – 1 LTR',
-          material: 'PET',
-          features: ['High Clarity', 'Chemical Resistant', 'Leak-Proof']
-        },
+        // Removed per client request — duplicate/unwanted page.
+        // {
+        //   id: 1,
+        //   title: 'Pesticides Bottles (100 ML – 250 ML – 500 ML – 1 LTR)',
+        //   slug: 'pesticides-bottles-100ml-250ml-500ml-1ltr',
+        //   imageUrl: '/listing/pet-bottles/pesticides-bottles.png',
+        //   capacity: '100 ML – 1 LTR',
+        //   material: 'PET',
+        //   features: ['High Clarity', 'Chemical Resistant', 'Leak-Proof']
+        // },
         {
           id: 2,
           title: '1 LTR Oil Jar',
@@ -1120,6 +1104,15 @@ export const productListingData = {
           capacity: '180 ml',
           material: 'PET',
           features: ['High Clarity', 'ROPP Neck', 'Pharma Grade']
+        },
+        {
+          id: 5,
+          title: 'Fridge Bottle Preform',
+          slug: '1-ltr-preform-fridge-bottles',
+          imageUrl: '/product-details/preforms/preform-fridge-bottle/preform-fridge-bottles-1.png',
+          capacity: '130 mm Height',
+          material: 'PET',
+          features: ['Custom Colour Options', 'Consistent Weight', 'Precision Moulded']
         }
       ],
       relatedProducts: [

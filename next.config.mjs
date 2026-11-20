@@ -5,6 +5,16 @@ const nextConfig = {
 
   async redirects() {
     return [
+      // --- Canonical host: redirect the bare apex domain to www ---------
+      // Vercel serves both bmraj.com and www.bmraj.com; without this, search
+      // engines and links see two copies of every page under two hosts.
+      {
+        source: '/:path*',
+        has: [{ type: 'host', value: 'bmraj.com' }],
+        destination: 'https://www.bmraj.com/:path*',
+        permanent: true,
+      },
+
       // --- From the SEO audit: legacy URLs that 404 today ---------------
       // Duplicated category segments (/<category>/<category>) and old slugs.
       {
@@ -72,10 +82,15 @@ const nextConfig = {
         permanent: true,
       },
       // Retired products — sent to the listing they used to sit in.
-      // (The Liner Type Drum was reinstated, so it has no redirect.)
       {
         source: '/drums-and-barrels/full-open-top-drums/185-kgs-210-ltr-drum',
         destination: '/drums-and-barrels/full-open-top-drums',
+        permanent: true,
+      },
+      // Liner Type Drum has now been restored a second time — no redirect.
+      {
+        source: '/drums-and-barrels/barrels/210-ltr-full-open-top-barrel',
+        destination: '/drums-and-barrels/barrels',
         permanent: true,
       },
       // The placeholder product replaced by the three flip top caps.

@@ -275,7 +275,7 @@ export const productDetailData = {
     },
     'wide-narrow-drum': {
       '50-ltr-wide-mouth-6-inch-8-inch': {
-        title: '50 LTR WIDE MOUTH (6 INCH & 8 INCH)',
+        title: '50 LTR WIDE MOUTH',
         subtitle: 'With Plastic Clamp & Lid or Threaded Lid',
         description: 'The 50 LTR Wide Mouth Drum offers excellent accessibility and strength, ideal for viscous, semi-solid, and powdered products. It ensures secure sealing, easy filling, and long-term durability for industrial and food-grade applications.',
         images: [
@@ -286,12 +286,12 @@ export const productDetailData = {
           '/product-details/wide-narrow-drum/50-ltr-wide-mouth-6-inch-8-inch/50-ltr-wide-mouth-6-inch-8-inch-05.png',
         ],
         technicalSpecification: {
-          description: 'Manufactured from high-quality HDPE, the 50 LTR Wide Mouth Drum has a 50-liter capacity, weighs approximately 2.8–3.2 kg, and features mouth openings of 6 inches or 8 inches. Available in custom colours, it includes clamp or threaded lids ensuring strength, safety, and compliance.'
+          description: 'Manufactured from high-quality HDPE, the 50 LTR Wide Mouth Drum has a 50-liter capacity and weighs approximately 2.8–3.2 kg. Available in custom colours, it includes clamp or threaded lids ensuring strength, safety, and compliance.'
         },
         specifications: [
           { label: 'Capacity', value: '50 Litres' },
           { label: 'Weight', value: '2.0 – 3.0 Kgs' },
-          { label: 'Mouth OD', value: '6 inch (152 mm) / 8 inch (203 mm)' },
+          { label: 'Mouth OD', value: 'Wide Mouth (As Per Requirement)' },
           { label: 'Material', value: 'Virgin High-Density Polyethylene (HDPE)' },
           { label: 'Molding Process', value: 'Blow Moulded for Uniform Wall Thickness' },
           { label: 'Lid Type', value: 'Plastic Clamp & Lid or Threaded Lid' },
@@ -315,7 +315,7 @@ export const productDetailData = {
           },
           {
             title: 'Can I customize the drum?',
-            content: 'Yes, available in different colours, mouth sizes (6" or 8"), and branding options. Capacity: 50 Ltr, Weight: 2.0–3.0 Kgs, Mouth OD: 6 & 8 Inch, Colour: As Per Requirement'
+            content: 'Yes, available in different colours and branding options. Capacity: 50 Ltr, Weight: 2.0–3.0 Kgs, Colour: As Per Requirement'
           }
         ]
       },
@@ -406,6 +406,7 @@ export const productDetailData = {
           }
         ]
       },
+      /* Removed per client request — duplicate of '50-ltr-narrow-mouth-2-inch-1-inch'.
       '50-ltr-narrow-mouth-drums': {
         title: '50 LTR NARROW MOUTH DRUM',
         subtitle: 'UN-Approved Drum for Lubricants and Industrial Liquid Packaging',
@@ -448,6 +449,7 @@ export const productDetailData = {
           }
         ]
       },
+      */
     },
 
     'rocket-drums': {
@@ -457,9 +459,6 @@ export const productDetailData = {
         description: 'The 50 LTR Rocket Drum Without Rib is a lightweight, smooth-body container designed for the efficient handling, storage, and transportation of industrial liquids such as lubricants, paints, and chemicals. Its streamlined design makes it easy to clean and ideal for applications where hygiene and aesthetics matter.',
         images: [
           '/product-details/rocket-drums/50-ltr-rocket-drum-without-rib/50-ltr-rocket-drum-without-rib.png',
-          '/product-details/rocket-drums/50-ltr-rocket-drum-without-rib/50-ltr-rocket-drum-without-rib-01.png',
-          '/product-details/rocket-drums/50-ltr-rocket-drum-without-rib/50-ltr-rocket-drum-without-rib-02.png',
-          '/product-details/rocket-drums/50-ltr-rocket-drum-without-rib/50-ltr-rocket-drum-without-rib-03.png',
         ],
         technicalSpecification: {
           description: 'Made from high-grade HDPE, this drum offers approximately 2.5 kg of lightweight handling capacity. The smooth outer surface resists dirt accumulation and allows for clean labeling. Sealing options include threaded or clamp-fit lids depending on application requirements.'
@@ -499,9 +498,7 @@ export const productDetailData = {
         subtitle: 'Rib-Reinforced Drums for Heavy-Duty Storage & Transport of Industrial Liquids',
         description: 'The 50 LTR Rocket Drum With Rib is a high-strength HDPE container designed for the safe handling and transport of lubricants, agrochemicals, and industrial fluids. Its ribbed body adds structural rigidity and stacking stability, making it suitable for heavy-duty and long-distance logistics applications.',
         images: [
-          '/product-details/rocket-drums/50-ltr-rocket-drum-with-rib/50-ltr-rocket-drum-with-rib-01.png',
-          '/product-details/rocket-drums/50-ltr-rocket-drum-with-rib/50-ltr-rocket-drum-with-rib-02.png',
-          '/product-details/rocket-drums/50-ltr-rocket-drum-with-rib/50-ltr-rocket-drum-with-rib-03.png',
+          '/product-details/rocket-drums/50-ltr-rocket-drum-without-rib/50-ltr-rocket-drum-without-rib-01.png',
         ],
         technicalSpecification: {
           description: 'Blow-moulded from virgin HDPE with a rib-reinforced body that enhances stacking strength and impact resistance. Supplied in standard blue with threaded or clamp-fit lid options. Ideal for export and domestic use, requiring dependable sealing and durability.'
@@ -638,7 +635,7 @@ export const productDetailData = {
         specifications: [
           { label: 'Capacity', value: '50 – 55 Litres' },
           { label: 'Weight', value: '2.8 – 3.4 Kgs (vary with model)' },
-          { label: 'Mouth OD', value: '62 mm (Narrow Mouth with Threaded / Clamp Lid)' },
+          { label: 'Mouth OD', value: '62 mm' },
           { label: 'Material', value: 'High-Density Polyethylene (HDPE)' },
           { label: 'Molding Process', value: 'Blow Moulded for Uniform Wall Thickness' },
           { label: 'Colour', value: 'As per Requirement' },
@@ -670,12 +667,11 @@ export const productDetailData = {
       'liner-type-drum': {
         title: 'LINER TYPE DRUM',
         subtitle: 'Dual-Layer HDPE Drum with Internal Liner for High-Purity Packaging',
-        description: 'The Liner Type Drum from BMRaj Plastics features a dual-layer barrier design—combining a robust outer HDPE shell with a built-in inner liner—to safeguard sensitive contents against contamination and chemical interaction. Engineered for industries where product purity is non-negotiable, these drums are perfect for chemicals, pharmaceutical ingredients, food additives, and specialty liquids that demand extra protection.',
+        description: 'The Liner Type Drum from BMRAJ Plastics features a dual-layer barrier design—combining a robust outer HDPE shell with a built-in inner liner—to safeguard sensitive contents against contamination and chemical interaction. Engineered for industries where product purity is non-negotiable, these drums are perfect for chemicals, pharmaceutical ingredients, food additives, and specialty liquids that demand extra protection.',
         images: [
-          '/product-details/barrels/liner-type-drum/liner-type-drum-01.jpg',
-          '/product-details/barrels/liner-type-drum/liner-type-drum-02.jpg',
-          '/product-details/barrels/liner-type-drum/liner-type-drum-03.jpg',
-          '/product-details/barrels/liner-type-drum/liner-type-drum-04.jpg',
+          '/product-details/barrels/liner-type-drum/Liner-type-drum1.png',
+          '/product-details/barrels/liner-type-drum/Liner-type-drum2.png',
+          '/product-details/barrels/liner-type-drum/Liner-type-drum3.png',
         ],
         technicalSpecification: {
           description: 'Made from virgin High-Density Polyethylene (HDPE) with a built-in inner liner, this drum provides a dual-layer barrier against moisture, UV rays, and chemical reactions. With a typical capacity of 210 litres, it is blow moulded for uniform strength and can be customised in colour, closure type, and branding to meet your specific application needs.'
@@ -689,14 +685,8 @@ export const productDetailData = {
           { label: 'Colour', value: 'As per Requirement' },
           { label: 'Applications', value: 'Chemicals, Pharmaceutical Ingredients, Food Additives, Specialty Liquids' }
         ],
-        parentCategory: {
-          name: 'Drums & Barrels',
-          slug: 'drums-and-barrels'
-        },
-        parentProduct: {
-          name: 'Barrels',
-          slug: 'barrels'
-        },
+        parentCategory: 'drums-and-barrels',
+        parentProduct: 'barrels',
         GlobalReachSection: {
           title: 'Choose the Liner Type Drum',
           description: 'Ideal for industries where product purity is non-negotiable, these drums are perfect for chemicals, pharmaceutical ingredients, food additives, and specialty liquids that demand extra protection.'
@@ -713,49 +703,6 @@ export const productDetailData = {
           {
             title: 'Can I customise the drum?',
             content: 'Yes. Tailor this product to your operational and branding requirements: Capacity: 210 Litres Standard / Custom Available, Approximate Weight: As per Requirement (depends on model), Material: Virgin HDPE Outer Shell + Built-in Inner Liner, Molding Process: Blow Moulded for Consistent Wall Thickness, Closure Options: 50 mm & 70 mm Top and Bottom Seal Plugs, Colour: Standard Blue / Custom Colours on Request, Branding: Label or Print Options Available.'
-          }
-        ]
-      },
-      '210-ltr-full-open-top-barrel': {
-        title: '210 LTR FULL OPEN TOP BARREL',
-        subtitle: 'Versatile HDPE Barrel for Easy Filling and Cleaning',
-        description: 'The 210 LTR Full Open Top Barrel is designed for applications requiring easy access for filling, mixing, or cleaning. Ideal for bulk storage of chemicals, oils, and food additives, it features a removable lid secured with a metal clamp ring to ensure tight sealing and reusability in industrial operations.',
-        images: [
-          '/product-details/barrels/210-ltr-full-open-top-barrel/210-ltr-full-open-top-01.png',
-          '/product-details/barrels/210-ltr-full-open-top-barrel/210-ltr-full-open-top-02.png',
-          '/product-details/barrels/210-ltr-full-open-top-barrel/210-ltr-full-open-top-03.png',
-          '/product-details/barrels/210-ltr-full-open-top-barrel/210-ltr-full-open-top-04.png'
-        ],
-        technicalSpecification: {
-          description: 'Manufactured from virgin high-density polyethylene (HDPE), the 210 LTR Full Open Top Barrel offers a net capacity of 210 litres. It features a removable top lid with a locking ring clamp and UN-compliant seal for safe transport of hazardous or sensitive materials. The smooth inner surface prevents residue buildup and ensures easy cleaning for reuse.'
-        },
-        specifications: [
-          { label: 'Capacity', value: '210 Litres' },
-          { label: 'Weight', value: 'As per Requirement' },
-          { label: 'Mouth Opening', value: '470mm' },
-          { label: 'Material', value: 'Virgin HDPE' },
-          { label: 'Molding Process', value: 'Blow Moulded' },
-          { label: 'Colour', value: 'As per Requirement' },
-          { label: 'Applications', value: 'Chemicals, Pharmaceutical Ingredients, Food Additives' }
-        ],
-        parentCategory: 'drums-and-barrels',
-        parentProduct: 'barrels',
-        GlobalReachSection: {
-          title: 'Choose the 210 LTR Full Open Top Barrel',
-          description: 'Engineered for safe handling, easy maintenance, and compliance across industrial applications.'
-        },
-        faq: [
-          {
-            title: 'What industries use the 210 LTR Full Open Top Barrel?',
-            content: 'Commonly used in chemical, food processing, and paint manufacturing industries where regular mixing or cleaning is required.'
-          },
-          {
-            title: 'Is it suitable for hazardous goods?',
-            content: 'Yes. UN-tested variants are available for hazardous and export-grade materials.'
-          },
-          {
-            title: 'Can I customise the barrel?',
-            content: 'Yes. Customisation options include: Capacity: 210 Litres, Weight: As per Requirement, Material: Virgin HDPE (High-Density Polyethylene), Molding Process: Blow Moulded, Closure: Removable Top with Lock Ring Clamp, Colour: Standard Blue / As per Requirement, Certification: UN-Certified Models Available, Applications: Chemicals, Paints, Inks, Food Additives.'
           }
         ]
       },
@@ -847,7 +794,7 @@ export const productDetailData = {
         ]
       },
       'plastic-barrels-drums': {
-        title: 'PLASTIC BARRELS & DRUMS',
+        title: '210 LTR DRUM',
         subtitle: 'High-Capacity HDPE Barrels for Lubricants and Industrial Oils',
         description: 'Engineered for heavy-duty applications, BMRAJ Plastic Barrels ensure superior strength and reusability. Blow moulded from virgin HDPE, they provide outstanding chemical resistance and stacking stability for lubricant, oil, and process fluid packaging.',
         images: [
@@ -871,7 +818,7 @@ export const productDetailData = {
         parentCategory: 'drums-and-barrels',
         parentProduct: 'barrels',
         GlobalReachSection: {
-          title: 'Choose the Plastic Barrels & Drums',
+          title: 'Choose the 210 LTR Drum',
           description: 'Strong, compliant, and reliable, built for global lubricant packaging standards.'
         },
         faq: [
@@ -2283,9 +2230,9 @@ export const productDetailData = {
       subtitle: '',
       description: 'This 200-gram container from BMRAJ is designed for durable, high-performance packaging of cheese spread and similar semi-solid food products. Manufactured using virgin food-grade PP through precision injection molding, it offers excellent sealing, stack-friendly design, and consistent performance for food-processing lines.',
       images: [
+        '/product-details/200-gms-cheese-spread-container-with-lid/200-gms-cheese-spread-container-03.jpg',
         '/product-details/200-gms-cheese-spread-container-with-lid/200-gms-cheese-spread-container-01.jpg',
         '/product-details/200-gms-cheese-spread-container-with-lid/200-gms-cheese-spread-container-02.jpg',
-        '/product-details/200-gms-cheese-spread-container-with-lid/200-gms-cheese-spread-container-03.jpg',
         '/product-details/200-gms-cheese-spread-container-with-lid/200-gms-cheese-spread-container-04.jpg',
       ],
       technicalSpecification: {
@@ -2344,6 +2291,7 @@ export const productDetailData = {
       subtitle: '',
       description: 'The 400 gms Dahi Masti Cup from BMRAJ is designed for hygienic and efficient dairy packaging. Manufactured using food-grade Polypropylene (PP) through advanced injection molding, it ensures high rigidity, superior sealing, and reliable performance for curd, yogurt, and fermented dairy products.',
       images: [
+        '/product-details/400-gms-dahi-masti-cup/400-gms-dahi-masti-cup-05.png',
         '/product-details/400-gms-dahi-masti-cup/400-gms-dahi-masti-cup-01.jpg',
         '/product-details/400-gms-dahi-masti-cup/400-gms-dahi-masti-cup-02.jpg',
         '/product-details/400-gms-dahi-masti-cup/400-gms-dahi-masti-cup-03.jpg',
@@ -2603,24 +2551,66 @@ export const productDetailData = {
     'shrikhand-container': {
       title: '500 Gram & 1 Kilo Shrikhand Container',
       subtitle: '',
-      description: 'Product details coming soon.',
+      description: 'BMRAJ\'s Shrikhand Container is designed for hygienic, leak-proof packaging of shrikhand and other strained dairy desserts in 500 gm and 1 kg formats. Manufactured using food-grade Polypropylene (PP) through precision injection molding, it ensures a secure lid fit, consistent wall thickness, and reliable performance across cold-chain storage, retail display, and distribution.',
       images: [
         '/product-details/shrikhand-container/shrikhand-container-01.jpg',
         '/product-details/shrikhand-container/shrikhand-container-02.jpg',
         '/product-details/shrikhand-container/shrikhand-container-03.jpg',
       ],
       technicalSpecification: {
-        description: ''
+        description: 'Injection-moulded with even wall thickness and a snug, snap-fit lid, this container is built to hold its shape and seal under refrigeration. Available in 500 gm and 1 kg capacities, it supports stacking and high-volume filling lines for dairy and confectionery packers.'
       },
       specifications: [
         { label: 'Capacity', value: '500 gm & 1 kg' },
-        { label: 'Material', value: 'To be confirmed' },
-        { label: 'Molding Process', value: 'To be confirmed' },
-        { label: 'Colour', value: 'To be confirmed' },
-        { label: 'Applications', value: 'To be confirmed' }
+        { label: 'Material', value: 'PP (Polypropylene – Food Grade)' },
+        { label: 'Molding Process', value: 'Injection Moulded' },
+        { label: 'Colour', value: 'Customizable / As Per Requirement' },
+        { label: 'Applications', value: 'Shrikhand, Dairy Desserts, Sweets, Food Packaging' }
       ],
       parentCategory: 'food-packaging',
-      faq: []
+      idealRange: {
+        title: 'Use Cases of BMRAJ\'s Shrikhand Container',
+        applications: [
+          {
+            title: 'Dairy & Dessert Packaging',
+            description: 'Purpose-built for shrikhand, yogurt-based sweets, and other strained dairy desserts.'
+          },
+          {
+            title: 'Cold Chain Distribution',
+            description: 'Holds shape and seal integrity through refrigerated storage and transport.'
+          },
+          {
+            title: 'Retail & Festive Packaging',
+            description: 'Clean, presentable finish suited to retail shelves and festive/seasonal demand.'
+          },
+          {
+            title: 'Food Manufacturing Units',
+            description: 'Compatible with automated filling and sealing lines for dairy and sweet manufacturers.'
+          },
+          {
+            title: 'Custom Branding & Presentation',
+            description: 'Available with customized colour, lid style, and labeling for private-label packaging.'
+          }
+        ]
+      },
+      GlobalReachSection: {
+        title: 'Hygienic Packaging for Shrikhand & Dairy Desserts',
+        description: 'Choose BMRAJ\'s Shrikhand Container for food-safe materials, secure sealing, and reliable performance across 500 gm and 1 kg formats.'
+      },
+      faq: [
+        {
+          title: 'What capacities is the Shrikhand Container available in?',
+          content: 'The container is available in 500 gm and 1 kg capacities to suit different pack sizes and retail requirements.'
+        },
+        {
+          title: 'What material is the Shrikhand Container made from?',
+          content: 'It is made from virgin food-grade Polypropylene (PP), ensuring hygiene, durability, and safe contact with dairy products.'
+        },
+        {
+          title: 'Can the container be customized?',
+          content: 'Yes. We offer customization in colour, lid style, and labeling to align with your brand and packaging line requirements.'
+        }
+      ]
     },
   },
 
@@ -2898,6 +2888,7 @@ export const productDetailData = {
           }
         ]
       },
+      /* Removed per client request — duplicate/unwanted pages.
       'thinner-cosmetics-bottles': {
         title: 'THINNER & COSMETICS BOTTLE',
         subtitle: 'HDPE Bottles for Thinner Liquids and Personal-Care Formulations.',
@@ -2986,6 +2977,7 @@ export const productDetailData = {
           }
         ]
       },
+      */
     },
     'containers-for-lubricants': {
       'plastic-jerry-can': {
@@ -3125,6 +3117,7 @@ export const productDetailData = {
   // PET Bottles & Preforms
   'pet-bottles-preforms': {
     'pet-bottles': {
+      /* Removed per client request — duplicate/unwanted page.
       'pesticides-bottles-100ml-250ml-500ml-1ltr': {
         title: 'PESTICIDES BOTTLES (AGRO)',
         subtitle: 'High-Strength PET Bottles for Agrochemical and Fertilizer Packaging.',
@@ -3167,6 +3160,7 @@ export const productDetailData = {
           }
         ]
       },
+      */
       '1-ltr-oil-jar': {
         title: '1 LTR OIL JAR (PET)',
         subtitle: 'High-Clarity PET Jar for Edible Oil and Lubricant Packaging',
@@ -3174,10 +3168,13 @@ export const productDetailData = {
         images: [
           '/product-details/pet-bottles/1-ltr-oil-jar/1-ltr-oil-jar-01.png',
           '/product-details/pet-bottles/1-ltr-oil-jar/1-ltr-oil-jar-02.png',
+          '/product-details/pet-bottles/1-ltr-oil-jar/1-ltr-oil-jar-08.jpg',
           '/product-details/pet-bottles/1-ltr-oil-jar/1-ltr-oil-jar-03.png',
           '/product-details/pet-bottles/1-ltr-oil-jar/1-ltr-oil-jar-04.png',
+          '/product-details/pet-bottles/1-ltr-oil-jar/1-ltr-oil-jar-09.png',
           '/product-details/pet-bottles/1-ltr-oil-jar/1-ltr-oil-jar-05.png',
           '/product-details/pet-bottles/1-ltr-oil-jar/1-ltr-oil-jar-06.png',
+          '/product-details/pet-bottles/1-ltr-oil-jar/1-ltr-oil-jar-10.png',
         ],
         technicalSpecification: {
           description: 'Each jar is precision blow-moulded for weight consistency and rigid structure. The 37 mm mouth OD allows controlled pouring and secure cap fit for leak-proof handling during storage and transport.'
@@ -3186,7 +3183,7 @@ export const productDetailData = {
           { label: 'Capacity', value: '1000 ml' },
           { label: 'Material', value: 'PET (Polyethylene Terephthalate)' },
           { label: 'Molding Process', value: 'Blow Moulded' },
-          { label: 'Weight', value: '70 g' },
+          { label: 'Weight', value: '68 gms' },
           { label: 'Colour', value: 'As per Requirement' },
           { label: 'Mouth OD', value: '38 mm' },
           { label: 'Applications', value: 'Edible Oil, Lubricants, Food Packaging, Industrial Fluids' }
@@ -3219,6 +3216,10 @@ export const productDetailData = {
         subtitle: 'High-Clarity PET Preform for Beverage, Edible Oil, and FMCG Packaging',
         description: 'The 500 ml PET Preform is engineered for consistent performance in beverage, edible oil, and FMCG bottle manufacturing. Injection moulded from virgin PET, it offers clarity, dimensional precision, and strength, ensuring smooth blowing and uniform results in every production cycle.',
         images: [
+          // Leads the gallery: shows the preform-and-bottle pair across three
+          // of the four capacities, which is the strongest single image for a
+          // product now spanning 100/250/500/1000 ml.
+          '/product-details/preforms/500-ml-preform-agro-pet-bottles/500-ml-preform-agro-pet-bottles-05.png',
           '/product-details/preforms/500-ml-preform-agro-pet-bottles/500-ml-preform-agro-pet-bottles-01.png',
           '/product-details/preforms/500-ml-preform-agro-pet-bottles/500-ml-preform-agro-pet-bottles-02.png',
           '/product-details/preforms/500-ml-preform-agro-pet-bottles/500-ml-preform-agro-pet-bottles-03.png',
@@ -3227,8 +3228,8 @@ export const productDetailData = {
           // table, so both are shown. Labelled so they're not mistaken for the
           // preform itself — shared with the Agro Bottle Cap page.
           {
-            src: '/product-details/agro-bottle-cap/agro-bottle-cap-01.png',
-            label: 'Cap',
+            src: '/product-details/agro-bottle-cap/pet-preform-caps-01.png',
+            label: 'PET Preform Caps',
             related: true,
           },
           {
@@ -3249,10 +3250,12 @@ export const productDetailData = {
           { label: 'Capacity', value: '100 ml, 250 ml, 500 ml & 1000 ml' },
           { label: 'Material', value: 'PET (Polyethylene Terephthalate)' },
           { label: 'Molding Process', value: 'Injection Moulded' },
-          { label: 'Weight', value: '55 gms' },
+          // Ordered to match Capacity above: 100 ml / 250 ml / 500 ml / 1000 ml.
+          { label: 'Weight', value: '30 gms, 36 gms, 55 gms & 68 gms' },
           { label: 'Colour', value: 'As per Requirement' },
           { label: 'Mouth OD', value: '38 mm' },
           { label: 'Cap', value: 'Available' },
+          { label: 'Wad', value: 'Available' },
           { label: 'Blowing Bottle', value: 'Available' },
           { label: 'Applications', value: 'Agriculture, Water, Juice, Edible Oil, FMCG Bottles & Jars' }
         ],
@@ -3321,6 +3324,49 @@ export const productDetailData = {
           }
         ]
       },
+      '1-ltr-preform-fridge-bottles': {
+        title: 'FRIDGE BOTTLE PREFORM',
+        subtitle: 'Fridge Bottle Preform for Custom Bottle Manufacturing Requirements',
+        description: 'The Fridge Bottle Preform is an intermediate component used in the production of Fridge bottles through blow moulding. With a specified weight of 50 g and height of 130 mm, it provides a preform format for bottle manufacturing. Available in customer-specified colours, it accommodates packaging requirements where colour and product specifications need to be tailored.',
+        images: [
+          '/product-details/preforms/preform-fridge-bottle/preform-fridge-bottles-1.png',
+          '/product-details/preforms/preform-fridge-bottle/preform-fridge-bottles-2.png',
+          '/product-details/preforms/preform-fridge-bottle/preform-fridge-bottles-3.png',
+          '/product-details/preforms/preform-fridge-bottle/preform-fridge-bottles-4.png',
+          '/product-details/preforms/preform-fridge-bottle/preform-fridge-bottles-5.png',
+          '/product-details/preforms/preform-fridge-bottle/preform-fridge-bottles-6.png',
+          '/product-details/preforms/preform-fridge-bottle/preform-fridge-bottles-7.png'
+        ],
+        technicalSpecification: {
+          description: 'Designed for Fridge bottle manufacturing, this preform is available in customer-specified colours and defined weight and height specifications.'
+        },
+        specifications: [
+          { label: 'Product Type', value: 'Fridge Bottle Preform' },
+          { label: 'Preform Colour', value: 'As per Customer Requirement' },
+          { label: 'Preform Weight', value: '50.00 ± 0.3 gm' },
+          { label: 'Preform Height', value: '130.00 ± 1 mm' },
+        ],
+        parentCategory: 'pet-bottles-preforms',
+        parentProduct: 'preforms',
+        GlobalReachSection: {
+          title: 'A Preform Built Around Your Bottle Requirements',
+          description: 'Start your Fridge bottle production with a preform that meets your specified dimensions and colour requirements. Contact us to discuss your packaging needs.'
+        },
+        faq: [
+          {
+            title: 'What is a Fridge bottle preform used for?',
+            content: 'A Fridge bottle preform is an intermediate plastic component used in bottle manufacturing. It is processed into the required bottle shape through a suitable moulding process.'
+          },
+          {
+            title: 'Can the Fridge bottle preform be supplied in different colours?',
+            content: 'Yes, the Fridge Bottle Preform colour can be customised according to customer requirements, allowing manufacturers to select colours that align with their packaging specifications.'
+          },
+          {
+            title: 'What are the weight and height specifications of this preform?',
+            content: 'The BMRAJ Fridge Bottle Preform has a specified weight of 50.00 ± 0.3 gm and height of 130.00 ± 1 mm, as per its product specification.'
+          }
+        ]
+      },
       'ropp-preform-90-ml': {
         title: 'ROPP PREFORM 90 ML',
         subtitle: 'Reliable PET ROPP Preform for Pharma and Small-Volume Liquid Bottles',
@@ -3345,7 +3391,7 @@ export const productDetailData = {
           { label: 'Neck OD with Thread', value: '24.10 ± 0.1 mm' },
           { label: 'Colour', value: 'As per Requirement' },
           { label: 'Closure Compatibility', value: 'ROPP Caps' },
-          { label: 'Applications', value: 'Pharma Syrups, Ayurvedic Liquids, Essential Oils, Nutraceutical Packaging' }
+          { label: 'Applications', value: 'For liquor' }
         ],
         parentCategory: 'pet-bottles-preforms',
         parentProduct: 'preforms',
@@ -3393,7 +3439,7 @@ export const productDetailData = {
           { label: 'Neck OD with Thread', value: '24.10 ± 0.1 mm' },
           { label: 'Colour', value: 'As per the requirement' },
           { label: 'Closure Compatibility', value: 'ROPP Caps' },
-          { label: 'Applications', value: 'Pharmaceutical Syrups, Nutraceuticals, Personal Care Liquids, FMCG Packaging' }
+          { label: 'Applications', value: 'For liquor' }
         ],
         parentCategory: 'pet-bottles-preforms',
         parentProduct: 'preforms',
@@ -3422,13 +3468,17 @@ export const productDetailData = {
   // Blow Molding Accessories - Direct Detail Pages (category -> detail, no listing page)
   'blow-molding-accessories': {
     'mouser-inner-plugs': {
-      title: 'Mouser & Inner Plugs (HDPE / PP)',
+      title: 'Mouser Caps & Inner Plugs (HDPE / PP)',
       subtitle: '',
       description: 'BMRAJ Mouser & Inner Plugs are engineered for precise sealing and compatibility with HDPE drums and jerrycans. Manufactured from high-density HDPE, it delivers strong torque resistance, leak protection, and tamper-proof reliability for industrial packaging and reconditioning lines.',
       images: [
         '/product-details/blow-molding-accessories/mouser-inner-plugs/mouser-inner-plugs-1.jpg',
         '/product-details/blow-molding-accessories/mouser-inner-plugs/mouser-inner-plugs-2.jpg',
         '/product-details/blow-molding-accessories/mouser-inner-plugs/mouser-inner-plugs-3.jpg',
+        '/product-details/blow-molding-accessories/mouser-inner-plugs/mouser-cap1.png',
+        '/product-details/blow-molding-accessories/mouser-inner-plugs/mouser-cap2.png',
+        '/product-details/blow-molding-accessories/mouser-inner-plugs/mouser-cap3.png',
+
       ],
       technicalSpecification: {
         description: 'Mouser-style drum cap includes a precision inner plug for tight sealing. Compatible with standard 2-inch drum openings.'
@@ -3490,17 +3540,33 @@ export const productDetailData = {
       subtitle: '',
       description: 'BMRAJ Bottle Caps and Inner Plugs are designed for secure, tamper-resistant, and leak-proof sealing of blow-moulded bottles and containers. Manufactured from virgin High-Density Polyethylene (HDPE) and Polypropylene (PP), they ensure dimensional accuracy, chemical resistance, and long-term reliability for industrial and commercial packaging.',
       images: [
-        '/product-details/blow-molding-accessories/bottle-caps-inner-plugs/bottle-caps-inner-plugs-1.jpg',
-        '/product-details/blow-molding-accessories/bottle-caps-inner-plugs/bottle-caps-inner-plugs-2.jpg',
-        '/product-details/blow-molding-accessories/bottle-caps-inner-plugs/bottle-caps-inner-plugs-3.jpg',
-        '/product-details/blow-molding-accessories/bottle-caps-inner-plugs/bottle-caps-inner-plugs-4.jpg',
+        // Leads with the newer shots, which show the cap and its inner plug
+        // together — a closer match to the product name than the older set,
+        // which only shows the caps on their own.
+        '/product-details/blow-molding-accessories/2-inch-caps-inner-plugs/2-inch-caps-inner-plugs-1.jpg',        
+        '/product-details/blow-molding-accessories/bottle-caps-inner-plugs/bottle-caps-inner-plugs-6.png',
+        '/product-details/blow-molding-accessories/bottle-caps-inner-plugs/bottle-caps-inner-plugs-8.png',
+        '/product-details/blow-molding-accessories/bottle-caps-inner-plugs/bottle-caps-inner-plugs-5.png',
+        '/product-details/blow-molding-accessories/bottle-caps-inner-plugs/bottle-caps-inner-plugs-7.png',
+        '/product-details/blow-molding-accessories/bottle-caps-inner-plugs/2-inch-cap-01.png',
+        '/product-details/blow-molding-accessories/bottle-caps-inner-plugs/2-inch-cap-02.png',
+        '/product-details/blow-molding-accessories/bottle-caps-inner-plugs/2-inch-cap-03.png',
+        '/product-details/blow-molding-accessories/bottle-caps-inner-plugs/bottle-caps-inner-plugs-forcard.png',
+        '/product-details/blow-molding-accessories/bottle-caps-inner-plugs/caps-inner-plugs-01.png',
+        '/product-details/blow-molding-accessories/bottle-caps-inner-plugs/caps-inner-plugs-02.png',
+        '/product-details/blow-molding-accessories/bottle-caps-inner-plugs/caps-inner-plugs-03.png',
+        '/product-details/blow-molding-accessories/bottle-caps-inner-plugs/caps-inner-plugs-04.png',
+        '/product-details/blow-molding-accessories/bottle-caps-inner-plugs/polycan-mouser-cap-01.png',
+        '/product-details/blow-molding-accessories/bottle-caps-inner-plugs/polycan-mouser-cap-02.png',
+        '/product-details/blow-molding-accessories/bottle-caps-inner-plugs/polycan-mouser-cap-03.png',
+        '/product-details/blow-molding-accessories/bottle-caps-inner-plugs/standard-polycan-mouser-cap.png',
       ],
       technicalSpecification: {
         description: 'Injection-moulded for a perfect fit and sealing torque. Available in multiple sizes for versatile bottle designs.'
       },
       specifications: [
         { label: 'Size', value: '1" / 1.5" / 2" / 2.5"' },
-        { label: 'Material', value: 'HDPE' },
+        { label: 'Material', value: 'HDPE & LD' },
         { label: 'Molding Process', value: 'Injection Moulded' },
         { label: 'Colour', value: 'As per the Requirement' },
         { label: 'Applications', value: 'Bottles, Containers, Lubricants, Agrochemicals' }
@@ -3640,47 +3706,6 @@ export const productDetailData = {
         }
       ]
     },
-    'flip-top-cap': {
-      title: 'Flip Top Cap',
-      subtitle: 'PP Flip Top Caps for Controlled Dispensing and Consumer Packaging Applications',
-      description: 'The Flip Top Cap range is made from virgin PP (Polypropylene), offering convenient dispensing and secure closure for personal care, cosmetic, FMCG, healthcare, and liquid packaging. Designed for smooth opening and controlled flow, these caps come in various sizes, orifice options, and finishes to meet packaging and branding needs. The technical details below further outline product adaptations.',
-      images: [
-        // TODO: replace with real Flip Top Cap images when available.
-        '/product-details/blow-molding-accessories/bottle-caps-inner-plugs/bottle-caps-inner-plugs-1.jpg',
-        '/product-details/blow-molding-accessories/bottle-caps-inner-plugs/bottle-caps-inner-plugs-2.jpg',
-        '/product-details/blow-molding-accessories/bottle-caps-inner-plugs/bottle-caps-inner-plugs-3.jpg',
-      ],
-      technicalSpecification: {
-        description: 'BMRAJ Flip Top Caps come in 35 mm, 40 mm, and 50 mm sizes, with customizable orifices and finishes for various packaging applications. Consider the benefits of adopting the Flip Top Cap range for your needs.'
-      },
-      specificationColumns: ['35 DIA FLIP TOP CAP', '40 DIA FLIP TOP CAP', '50 DIA FLIP TOP CAP'],
-      specifications: [
-        { label: 'Material', values: ['Virgin PP', 'Virgin PP', 'Virgin PP'] },
-        { label: 'Cap Orifice Options', values: ['3 mm & 5 mm Available', '3 mm & 5 mm Available', '3 mm & 5 mm Available'] },
-        { label: 'Finish Options', values: ['Matt & Gloss Available', 'Matt & Gloss Available', 'Matt & Gloss Available'] },
-        { label: 'Colour', values: ['As per Requirement', 'As per Requirement', 'As per Requirement'] },
-        { label: 'Applications', values: ['Personal Care, Cosmetics, FMCG Liquids, Healthcare Packaging', 'Personal Care, Cosmetics, FMCG Liquids, Healthcare Packaging', 'Personal Care, Cosmetics, FMCG Liquids, Healthcare Packaging'] }
-      ],
-      parentCategory: 'blow-molding-accessories',
-      GlobalReachSection: {
-        title: 'Choose the Flip Top Cap Range',
-        description: 'Experience convenient dispensing and customizable finish options tailored for modern consumers and liquid packaging. For assistance, consult our FAQ section below.'
-      },
-      faq: [
-        {
-          title: 'What products are Flip Top Caps commonly used for?',
-          content: 'Flip Top Caps are ideal for packaging personal care, cosmetic, and healthcare products like lotions, shampoos, gels, creams, and cleaners. They provide secure closure, controlled dispensing, and help maintain product hygiene and freshness in everyday use.'
-        },
-        {
-          title: 'Are different dispensing orifice sizes available?',
-          content: 'BMRAJ Flip Top Caps are available with 3 mm and 5 mm orifice sizes, allowing precise and controlled dispensing. These options make them suitable for a variety of liquid products, meeting packaging requirements for both thin and thick formulations.'
-        },
-        {
-          title: 'Can the caps be manufactured in different finishes and colours?',
-          content: 'Flip Top Caps are available in matt or gloss finishes and can be manufactured in custom colors to match your brand identity. This flexibility enhances product shelf appeal and supports cohesive, attractive packaging solutions.'
-        }
-      ]
-    },
     'agro-bottle-cap': {
       title: 'Agro Bottle Cap',
       subtitle: 'HDPE Bottle Cap for Agrochemical and Liquid Packaging Applications',
@@ -3689,7 +3714,7 @@ export const productDetailData = {
         // Both materials are offered, so each is badged rather than leaving a
         // visitor to guess which cap they're looking at.
         {
-          src: '/product-details/agro-bottle-cap/agro-bottle-cap-01.png',
+          src: '/product-details/agro-bottle-cap/agro-bottle-cap-hdpe-01.png',
           label: 'HDPE Agro Cap',
         },
         {
@@ -3809,7 +3834,7 @@ export const productDetailData = {
       },
       specifications: [
         { label: 'Size', value: '10 Inch' },
-        { label: 'Material', value: 'HDPE Cap + Metal Clamp' },
+        { label: 'Material', value: 'HDPE Cap + Metal and Plastic Clamp Available ' },
         { label: 'Molding Process', value: 'Injection Moulded' },
         { label: 'Colour', value: 'As per Requirement' },
         { label: 'Applications', value: 'Industrial Chemicals, Open-Top Containers' }
@@ -3859,6 +3884,47 @@ export const productDetailData = {
         }
       ]
     },
+    'bunks-210-litre-cap': {
+      title: '210 LITRE DRUM BUNG',
+      subtitle: 'PP Drum Bung with LLDPE Ring for Industrial Drum Closure Applications',
+      description: 'The 210 Litre Drum Bung is designed for closure fitment in large-capacity industrial drums used for liquid storage and transportation. Made from PP (Polypropylene) with an LLDPE (Linear Low-Density Polyethylene) ring, it features a two-material construction and a 55 mm outer diameter for drum closure applications.',
+      images: [
+        '/product-details/blow-molding-accessories/bunks-210-litre-cap/bunks-210-litre-cap-01.png',
+        '/product-details/blow-molding-accessories/bunks-210-litre-cap/bunks-210-litre-cap-02.png',
+        '/product-details/blow-molding-accessories/bunks-210-litre-cap/bunks-210-litre-cap-03.png',
+        '/product-details/blow-molding-accessories/bunks-210-litre-cap/bunks-210-litre-cap-04.png',
+      ],
+      technicalSpecification: {
+        description: 'Designed for large-capacity drum packaging, the 210 Litre Drum Bung combines a PP bung body with an LLDPE ring.'
+      },
+      specifications: [
+        { label: 'Product Type', value: '210 Litre Drum Bung' },
+        { label: 'Bung Material', value: 'PP (Polypropylene)' },
+        { label: 'Ring Material', value: 'LLDPE (Linear Low-Density Polyethylene)' },
+        { label: 'Cap Outer Diameter', value: '55 mm' },
+        { label: 'Application', value: '210 Litre Industrial Drums' }
+      ],
+      parentCategory: 'blow-molding-accessories',
+      GlobalReachSection: {
+        title: 'A Closure Solution for Large-Capacity Drums',
+        description: 'A suitable closure is essential for industrial drum handling and storage. BMRAJ\'s 210 Litre Drum Bung combines a PP bung and LLDPE ring for large-capacity drum packaging requirements.'
+      },
+      faq: [
+        {
+          title: 'What is a 210 Litre Drum Bung used for?',
+          content: 'A 210 Litre Drum Bung is used to close openings in industrial drums designed for liquid storage and transportation, providing a closure component for large-capacity drum packaging.'
+        },
+        {
+          title: 'What materials are used in the 210 Litre Drum Bung?',
+          content: 'The 210 Litre Drum Bung features a PP (Polypropylene) body and an LLDPE (Linear Low-Density Polyethylene) ring, combining two materials in one drum closure component.'
+        },
+        {
+          title: 'What is the outer diameter of this drum bung?',
+          content: 'The BMRAJ 210 Litre Drum Bung has a specified cap outer diameter of 55 mm, making it suitable for drum closure requirements based on the specified dimensions.'
+        }
+      ]
+    },
+    /* Archived per client request.
     '2-inch-caps-inner-plugs': {
       title: '2-Inch Caps & Inner Plugs',
       subtitle: '',
@@ -3924,6 +3990,7 @@ export const productDetailData = {
         }
       ]
     },
+    */
     '14-inch-caps': {
       title: '14-Inch Cap & Clamp',
       subtitle: '',
@@ -4138,11 +4205,6 @@ export const productDetailData = {
       specifications: [
         { label: 'Product Type', value: '35 DIA Flip Top Cap' },
         { label: 'Material', value: 'PP (Polypropylene)' },
-        { label: 'Cap Weight', value: '4.40 ± 0.30 g' },
-        { label: 'Cap Height', value: '20.00 ± 0.2 mm' },
-        { label: 'Cap OD', value: '33.00 ± 0.2 mm' },
-        { label: 'Sleeve Ring OD', value: '22.90 ± 0.2 mm' },
-        { label: 'BIP Ring OD', value: '10.00 ± 0.15 mm' },
         { label: 'Cap Orifice', value: '3 mm & 5 mm Available' },
         { label: 'Cap Finish', value: 'Matt & Gloss Available' },
         { label: 'Metalization', value: 'Available' }
@@ -4184,11 +4246,6 @@ export const productDetailData = {
       specifications: [
         { label: 'Product Type', value: '40 DIA Flip Top Cap' },
         { label: 'Material', value: 'PP (Polypropylene)' },
-        { label: 'Cap Weight', value: '5.75 ± 0.30 g' },
-        { label: 'Cap Height', value: '23.30 ± 0.2 mm' },
-        { label: 'Cap OD', value: '38.30 ± 0.2 mm' },
-        { label: 'Sleeve Ring OD', value: '22.90 ± 0.2 mm' },
-        { label: 'BIP Ring OD', value: '10.00 ± 0.15 mm' },
         { label: 'Cap Orifice', value: '3 mm & 5 mm Available' },
         { label: 'Cap Finish', value: 'Matt & Gloss Available' },
         { label: 'Metalization', value: 'Available' }
@@ -4219,10 +4276,13 @@ export const productDetailData = {
       description: 'The 50 DIA Flip Top Cap is the biggest model in BMRAJ\'s flip top cap range, with a 47.60 mm outer diameter and 24.30 mm height. Made from polypropylene, it\'s designed for easy opening and controlled dispensing in larger packaging. You can choose a 3 mm or 5 mm orifice and pick either a matt or gloss finish.',
       images: [
         '/product-details/cosmetic-caps/50-dia-flip-top-cap-01.png',
-        '/product-details/cosmetic-caps/50-dia-flip-top-cap-02.jpg',
+        '/product-details/cosmetic-caps/50-dia-flip-top-cap-02.png',
+        '/product-details/cosmetic-caps/50-dia-flip-top-cap-03.png',
+        '/product-details/cosmetic-caps/50-dia-flip-top-cap-04.png',
+
         // Borrowed from the 35 DIA set until a third 50 DIA shot is available —
         // the two closures look near-identical in white.
-        '/product-details/cosmetic-caps/35-dia-flip-top-cap-01.jpg',
+        // '/product-details/cosmetic-caps/35-dia-flip-top-cap-01.jpg',
       ],
       technicalSpecification: {
         description: 'The 50 DIA Flip Top Cap is bigger and heavier than the 35 DIA and 40 DIA versions. It\'s a good choice if you need a larger closure, and you still get the same orifice and finish options.'
@@ -4230,11 +4290,6 @@ export const productDetailData = {
       specifications: [
         { label: 'Product Type', value: '50 DIA Flip Top Cap' },
         { label: 'Material', value: 'PP (Polypropylene)' },
-        { label: 'Cap Weight', value: '8.30 ± 0.30 g' },
-        { label: 'Cap Height', value: '24.30 ± 0.2 mm' },
-        { label: 'Cap OD', value: '47.60 ± 0.2 mm' },
-        { label: 'Sleeve Ring OD', value: '22.90 ± 0.2 mm' },
-        { label: 'BIP Ring OD', value: '10.00 ± 0.15 mm' },
         { label: 'Cap Orifice', value: '3 mm & 5 mm Available' },
         { label: 'Cap Finish', value: 'Matt & Gloss Available' },
         { label: 'Metalization', value: 'Available' }
@@ -4256,6 +4311,85 @@ export const productDetailData = {
         {
           title: 'Can the 50 DIA Flip Top Cap be supplied with different surface finishes?',
           content: 'Yes. BMRAJ offers the 50 DIA Flip Top Cap in both matt and gloss finishes to suit different bottle designs and packaging presentations.'
+        }
+      ]
+    },
+  },
+
+  // Pharma - Direct Detail Pages (category -> detail, no listing page)
+  'pharma': {
+    'medipack': {
+      title: 'MEDIPACK',
+      subtitle: 'Heavy-Duty HDPE Storage Container for Bulk Pharmaceutical Packaging',
+      description: 'The Medipack is a heavy-duty HDPE storage container purpose-built for bulk pharmaceutical packaging and storage, offering a 35 kg capacity within a robust, stackable format. Manufactured from virgin HDPE, it combines a tamper-evident seal lock, custom print and colour options, and export-ready pallet sizing to meet the handling and traceability demands of pharma supply chains.',
+      images: [
+        // '/product-details/medipack/medipack-01.png',
+        '/product-details/medipack/medipack-03.png',
+        // '/product-details/medipack/medipack-04.png',
+        '/product-details/medipack/medipack-02.png',
+        '/product-details/medipack/medipack-05.png',
+        '/product-details/medipack/medipack-07.jpeg',
+        {
+          src: '/product-details/medipack/medipack-06.png',
+          label: 'Seal Lock',
+        },
+      ],
+      technicalSpecification: {
+        description: 'Built for bulk pharma storage, the Medipack holds a 35 kg fill capacity in a rigid virgin HDPE body weighing 2.8–3 kg empty. A seal lock secures the lid against tampering during transit, while surface printing is available for batch, product, or regulatory labelling. The container is engineered for an 8+8 loading configuration on a standard 1200 x 800 mm export pallet.'
+      },
+      specifications: [
+        { label: 'Product Type', value: 'Medipack' },
+        { label: 'Material', value: 'Virgin HDPE' },
+        { label: 'Product Weight', value: '2.8 – 3 kg' },
+        { label: 'Capacity', value: '35 kg (Storage)' },
+        { label: 'Colour', value: 'As Per Requirement' },
+        { label: 'Seal Lock', value: 'Available' },
+        { label: 'Printing', value: 'Available' },
+        { label: 'Export Pallet Loading (1200 x 800 mm)', value: '8 + 8 (16 Units/Pallet)' },
+        { label: 'Applications', value: 'Pharma' }
+      ],
+      parentCategory: 'pharma',
+      idealRange: {
+        title: 'Use Cases of BMRAJ\'s Medipack',
+        applications: [
+          {
+            title: 'Bulk Pharma Storage',
+            description: 'Designed to hold and protect 35 kg of pharmaceutical raw materials, intermediates, or finished goods.'
+          },
+          {
+            title: 'Tamper-Evident Transport',
+            description: 'An integrated seal lock secures contents during transit and confirms the container has not been opened en route.'
+          },
+          {
+            title: 'Export & Logistics',
+            description: 'Sized for an 8+8 loading pattern on a standard 1200 x 800 mm export pallet for efficient container and truck loading.'
+          },
+          {
+            title: 'Regulatory Labelling',
+            description: 'Printing is available for batch numbers, product identification, and compliance labelling directly on the container.'
+          },
+          {
+            title: 'Reusable Industrial Packaging',
+            description: 'Rigid virgin HDPE construction supports repeated use across multiple fill-transport-return cycles.'
+          }
+        ]
+      },
+      GlobalReachSection: {
+        title: 'Reliable Bulk Packaging for Pharma Supply Chains',
+        description: 'Choose BMRAJ\'s Medipack for secure, export-ready pharmaceutical storage — engineered for tamper-evidence, traceable printing, and efficient pallet logistics.'
+      },
+      faq: [
+        {
+          title: 'What is the storage capacity of the Medipack?',
+          content: 'The Medipack is designed for a 35 kg storage capacity, with an empty product weight of 2.8–3 kg.'
+        },
+        {
+          title: 'Is the Medipack tamper-evident?',
+          content: 'Yes. It is fitted with a seal lock that secures the container and indicates if it has been opened during transit.'
+        },
+        {
+          title: 'Can the Medipack be printed or customized?',
+          content: 'Yes. Printing is available for batch and product information, and colour can be customized as per requirement.'
         }
       ]
     },

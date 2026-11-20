@@ -2,6 +2,7 @@
 
 import Link from "next/link";
 import { getIndustries } from "@/data/industries";
+import { getIndustryPageData } from "@/data/industriesPageData";
 
 const IndustryCard = ({ industry, productCount }) => (
   <Link
@@ -25,19 +26,13 @@ const IndustryCard = ({ industry, productCount }) => (
 const IndustriesMegaMenu = ({ isOpen, onClose }) => {
   const industries = getIndustries();
 
-  // Product counts for each industry (matching the screenshot)
-  const productCounts = {
-    'homecare': 23,
-    'caps-closures': 28,
-    'fmcg': 23,
-    'industrial': 12,
-    'food-beverage': 12,
-    'automotive': 6,
-    'personal-care': 4,
-    'healthcare': 53,
-    'pesticides-fertilizers': 23,
-    'chemicals': 15,
-  };
+  // Product counts are derived from each industry's actual product list,
+  // so the dropdown always matches what the industry page renders.
+  const productCounts = industries.reduce((acc, industry) => {
+    const data = getIndustryPageData(industry.id);
+    acc[industry.id] = data?.products?.length || 0;
+    return acc;
+  }, {});
 
   if (!isOpen) return null;
 

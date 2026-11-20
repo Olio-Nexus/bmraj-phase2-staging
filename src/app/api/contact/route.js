@@ -7,6 +7,7 @@ import {
   isValidEmail,
 } from "@/lib/mail";
 import { appendToSheet, isSheetConfigured } from "@/lib/sheet";
+import { verifyRecaptcha } from "@/lib/recaptcha";
 
 export const runtime = "nodejs";
 
@@ -28,7 +29,20 @@ export async function POST(request) {
     return NextResponse.json({ ok: false, error: "Invalid JSON body" }, { status: 400 });
   }
 
-  const { fullName, companyName, phoneNumber, email, product, message } = body || {};
+  const { fullName, companyName, phoneNumber, email, product, message, recaptchaToken } = body || {};
+
+  // Verify the reCAPTCHA token before doing any work, so bot submissions are
+  // rejected up front. Fails open only when no secret key is configured.
+  const remoteIp =
+    request.headers.get("x-forwarded-for")?.split(",")[0]?.trim() || undefined;
+  const recaptcha = await verifyRecaptcha(recaptchaToken, "contact", remoteIp);
+  if (!recaptcha.ok) {
+    console.warn("[contact] reCAPTCHA rejected:", recaptcha.reason, "score:", recaptcha.score);
+    return NextResponse.json(
+      { ok: false, error: "Could not verify you are human. Please try again." },
+      { status: 400 }
+    );
+  }
 
   if (!fullName || !companyName || !phoneNumber || !email) {
     return NextResponse.json(
@@ -59,8 +73,11 @@ export async function POST(request) {
     );
   }
 
-  // Append to the Google Sheet first. Both the sheet write and the email must
-  // succeed, so if this fails we abort before sending the email (no duplicate).
+  // Try to append to the Google Sheet, but never lose a lead over it: if the
+  // sheet write fails, we still send the email below (with a warning banner)
+  // so the enquiry always reaches the inbox.
+  let sheetFailed = false;
+  let sheetErrorMessage = "";
   if (isSheetConfigured()) {
     try {
       await appendToSheet({
@@ -73,11 +90,9 @@ export async function POST(request) {
         message,
       });
     } catch (err) {
-      console.error("[contact] sheet append failed", err);
-      return NextResponse.json(
-        { ok: false, error: "Could not save your enquiry. Please try again." },
-        { status: 502 }
-      );
+      sheetFailed = true;
+      sheetErrorMessage = err?.message || String(err);
+      console.error("[contact] sheet append failed — sending email anyway", err);
     }
   }
 
@@ -92,24 +107,38 @@ export async function POST(request) {
     ["Product", product],
   ];
 
-  const subject = `New contact: ${fullName}${companyName ? ` — ${companyName}` : ""}`;
+  // Flag failed sheet writes in the subject + body so nobody assumes the lead
+  // was also recorded in the sheet when it wasn't.
+  const subject = `${sheetFailed ? "[SHEET FAILED] " : ""}New contact: ${fullName}${companyName ? ` — ${companyName}` : ""}`;
+  const sheetWarning = sheetFailed
+    ? `⚠️ This lead could NOT be saved to the Google Sheet (${sheetErrorMessage}). Please add it manually.`
+    : "";
+
+  const baseIntro = "A new enquiry has been submitted through the BMRAJ contact form.";
+  const intro = sheetWarning ? `${sheetWarning}\n\n${baseIntro}` : baseIntro;
 
   try {
     await transporter.sendMail({
-      from: `"BMRaj Website" <${fromAddress}>`,
+      from: `"BMRAJ Website" <${fromAddress}>`,
       to: config.CONTACT_TO,
       ...(config.CONTACT_CC ? { cc: config.CONTACT_CC } : {}),
       replyTo: email,
       subject,
-      text: buildText({ heading: "New Contact Lead", rows, message }),
+      text: buildText({
+        heading: sheetWarning ? `${sheetWarning}\n\nNew Contact Lead` : "New Contact Lead",
+        rows,
+        message,
+      }),
       html: buildHtml({
         heading: "New Contact Lead",
-        intro: "A new enquiry has been submitted through the BMRaj contact form.",
+        intro,
         rows,
         message,
       }),
     });
 
+    // The lead reached the inbox, so the visitor sees success regardless of the
+    // sheet result. The email itself is flagged when the sheet write failed.
     return NextResponse.json({ ok: true });
   } catch (err) {
     console.error("[contact] sendMail failed", err);
