@@ -26,7 +26,8 @@ export const productDetailData = {
           { label: 'Molding Process', value: 'Blow Moulded for Uniform Wall Thickness' },
           { label: 'Lid Type', value: 'Plastic or Metal Clamp with Threaded Lid' },
           { label: 'Colour', value: 'Custom Colours' },
-          { label: 'Applications', value: 'Grease, adhesives (e.g., Fevicol), industrial powders, semi-solids, and process chemicals' }
+          { label: 'Applications', value: 'Grease, adhesives (e.g., Fevicol), industrial powders, semi-solids, and process chemicals' },
+          { label: 'Printing Process', value: 'Adhesive Labels' },
         ],
         parentCategory: 'drums-and-barrels',
         parentProduct: 'full-open-top-drums',
@@ -70,7 +71,8 @@ export const productDetailData = {
           { label: 'Molding Process', value: 'Blow Moulded for Uniform Wall Thickness' },
           { label: 'Lid Type', value: 'Metal Clamp with Lid' },
           { label: 'Colour', value: 'Standard Blue / Custom Colours Available' },
-          { label: 'Applications', value: 'Grease, adhesives, pastes, resins, and powdered industrial materials' }
+          { label: 'Applications', value: 'Grease, adhesives, pastes, resins, and powdered industrial materials' },
+          { label: 'Printing Process', value: 'Adhesive Labels' },
         ],
         parentCategory: 'drums-and-barrels',
         parentProduct: 'full-open-top-drums',
@@ -114,7 +116,8 @@ export const productDetailData = {
           { label: 'Molding Process', value: 'Blow Moulded for Uniform Wall Thickness' },
           { label: 'Lid Type', value: 'Metal Clamp with Lid or Threaded Lid' },
           { label: 'Colour', value: 'Standard Blue / Custom Colours Available' },
-          { label: 'Applications', value: 'Grease, adhesives, pastes, resins, and powdered industrial materials' }
+          { label: 'Applications', value: 'Grease, adhesives, pastes, resins, and powdered industrial materials' },
+          { label: 'Printing Process', value: 'Adhesive Labels' },
         ],
         parentCategory: 'drums-and-barrels',
         parentProduct: 'full-open-top-drums',
@@ -161,7 +164,8 @@ export const productDetailData = {
           { label: 'Molding Process', value: 'Blow Moulded for Uniform Wall Thickness' },
           { label: 'Lid Type', value: 'Metal Clamp & Lid or Threaded Lid' },
           { label: 'Colour', value: 'Standard Blue / Custom Colours Available' },
-          { label: 'Applications', value: 'Chemicals, agro-products, food, lubricants, and powdered or semi-solid materials' }
+          { label: 'Applications', value: 'Chemicals, agro-products, food, lubricants, and powdered or semi-solid materials' },
+          { label: 'Printing Process', value: 'Adhesive Labels' },
         ],
         parentCategory: 'drums-and-barrels',
         parentProduct: 'full-open-top-drums',
@@ -206,7 +210,8 @@ export const productDetailData = {
           { label: 'Molding Process', value: 'Blow Moulded for Uniform Wall Thickness' },
           { label: 'Lid Type', value: 'Metal Clamp with Lid or Threaded Lid' },
           { label: 'Colour', value: 'Customizable' },
-          { label: 'Applications', value: 'Chemicals, lubricants, agro-products, food ingredients, pastes, and powdered materials' }
+          { label: 'Applications', value: 'Chemicals, lubricants, agro-products, food ingredients, pastes, and powdered materials' },
+          { label: 'Printing Process', value: 'Adhesive Labels' },
         ],
         parentCategory: 'drums-and-barrels',
         parentProduct: 'full-open-top-drums',
@@ -249,7 +254,8 @@ export const productDetailData = {
           { label: 'Closure Type', value: 'Locking Lid with Clamp Ring' },
           { label: 'Colour', value: 'As per Requirement' },
           { label: 'Certification', value: 'UN Approved' },
-          { label: 'Applications', value: 'Lubricants, Greases, Adhesives, Industrial Fluids' }
+          { label: 'Applications', value: 'Lubricants, Greases, Adhesives, Industrial Fluids' },
+          { label: 'Printing Process', value: 'Adhesive Labels' },
         ],
         parentCategory: 'drums-and-barrels',
         parentProduct: 'full-open-top-drums',
@@ -296,7 +302,8 @@ export const productDetailData = {
           { label: 'Molding Process', value: 'Blow Moulded for Uniform Wall Thickness' },
           { label: 'Lid Type', value: 'Plastic Clamp & Lid or Threaded Lid' },
           { label: 'Colour', value: 'As Per Requirement' },
-          { label: 'Applications', value: 'Chemicals, agro-products, food ingredients, lubricants, powders, semi-solid materials' }
+          { label: 'Applications', value: 'Chemicals, agro-products, food ingredients, lubricants, powders, semi-solid materials' },
+          { label: 'Printing Process', value: 'Adhesive Labels' },
         ],
         parentCategory: 'drums-and-barrels',
         parentProduct: 'wide-narrow-drum',
@@ -339,7 +346,8 @@ export const productDetailData = {
           { label: 'Molding Process', value: 'Blow Moulded for Uniform Wall Thickness' },
           { label: 'Lid Type', value: 'Plastic Clamp & Lid or Threaded Lid' },
           { label: 'Colour', value: 'As Per Requirement' },
-          { label: 'Applications', value: 'Liquid chemicals, solvents, oils, lubricants, and industrial process fluids' }
+          { label: 'Applications', value: 'Liquid chemicals, solvents, oils, lubricants, and industrial process fluids' },
+          { label: 'Printing Process', value: 'Adhesive Labels' },
         ],
         parentCategory: 'drums-and-barrels',
         parentProduct: 'wide-narrow-drum',
@@ -383,7 +391,8 @@ export const productDetailData = {
           { label: 'Molding Process', value: 'Blow Moulded for Uniform Wall Thickness' },
           { label: 'Lid Type', value: 'Plastic Clamp & Lid or Threaded Lid' },
           { label: 'Colour', value: 'Standard Blue / Custom Colours Available' },
-          { label: 'Applications', value: 'Bulk packaging of chemicals, lubricants, food ingredients, and industrial materials' }
+          { label: 'Applications', value: 'Bulk packaging of chemicals, lubricants, food ingredients, and industrial materials' },
+          { label: 'Printing Process', value: 'Adhesive Labels' },
         ],
         parentCategory: 'drums-and-barrels',
         parentProduct: 'wide-narrow-drum',
@@ -459,6 +468,11 @@ export const productDetailData = {
         description: 'The 50 LTR Rocket Drum Without Rib is a lightweight, smooth-body container designed for the efficient handling, storage, and transportation of industrial liquids such as lubricants, paints, and chemicals. Its streamlined design makes it easy to clean and ideal for applications where hygiene and aesthetics matter.',
         images: [
           '/product-details/rocket-drums/50-ltr-rocket-drum-without-rib/50-ltr-rocket-drum-without-rib.png',
+          '/listing/rocket-drums/drum-without-rib-1.png',
+          '/listing/rocket-drums/without-rib-2.webp',
+          '/listing/rocket-drums/without-rib-4.webp',
+          '/listing/rocket-drums/without-rib-5.webp',
+          '/listing/rocket-drums/without-rib-6.webp',
         ],
         technicalSpecification: {
           description: 'Made from high-grade HDPE, this drum offers approximately 2.5 kg of lightweight handling capacity. The smooth outer surface resists dirt accumulation and allows for clean labeling. Sealing options include threaded or clamp-fit lids depending on application requirements.'
@@ -470,7 +484,8 @@ export const productDetailData = {
           { label: 'Material', value: 'HDPE (High-Density Polyethylene)' },
           { label: 'Molding Process', value: 'Blow Moulded' },
           { label: 'Colour', value: 'As per Requirement' },
-          { label: 'Applications', value: 'Lubricants, Paints, Industrial Chemicals, Solvents' }
+          { label: 'Applications', value: 'Lubricants, Paints, Industrial Chemicals, Solvents' },
+          { label: 'Printing Process', value: 'Adhesive Labels' },
         ],
         parentCategory: 'drums-and-barrels',
         parentProduct: 'rocket-drums',
@@ -499,6 +514,7 @@ export const productDetailData = {
         description: 'The 50 LTR Rocket Drum With Rib is a high-strength HDPE container designed for the safe handling and transport of lubricants, agrochemicals, and industrial fluids. Its ribbed body adds structural rigidity and stacking stability, making it suitable for heavy-duty and long-distance logistics applications.',
         images: [
           '/product-details/rocket-drums/50-ltr-rocket-drum-without-rib/50-ltr-rocket-drum-without-rib-01.png',
+          '/listing/rocket-drums/with-rib-7.webp',
         ],
         technicalSpecification: {
           description: 'Blow-moulded from virgin HDPE with a rib-reinforced body that enhances stacking strength and impact resistance. Supplied in standard blue with threaded or clamp-fit lid options. Ideal for export and domestic use, requiring dependable sealing and durability.'
@@ -510,7 +526,8 @@ export const productDetailData = {
           { label: 'Material', value: 'High-Density Polyethylene (HDPE)' },
           { label: 'Molding Process', value: 'Blow Moulded' },
           { label: 'Colour', value: 'As per Requirement' },
-          { label: 'Applications', value: 'Lubricants, agrochemicals, detergents, and general industrial liquids' }
+          { label: 'Applications', value: 'Lubricants, agrochemicals, detergents, and general industrial liquids' },
+          { label: 'Printing Process', value: 'Adhesive Labels' },
         ],
         parentCategory: 'drums-and-barrels',
         parentProduct: 'rocket-drums',
@@ -596,7 +613,8 @@ export const productDetailData = {
           { label: 'Material', value: 'High-Density Polyethylene (HDPE)' },
           { label: 'Molding Process', value: 'Blow / Injection Moulded for Uniform Wall Thickness' },
           { label: 'Colour', value: 'As per Requirement' },
-          { label: 'Applications', value: 'Lubricants, greases, additives, automotive fluids, and industrial maintenance products' }
+          { label: 'Applications', value: 'Lubricants, greases, additives, automotive fluids, and industrial maintenance products' },
+          { label: 'Printing Process', value: 'Adhesive Labels' },
         ],
         parentCategory: 'drums-and-barrels',
         parentProduct: 'oil-grease-containers',
@@ -639,7 +657,8 @@ export const productDetailData = {
           { label: 'Material', value: 'High-Density Polyethylene (HDPE)' },
           { label: 'Molding Process', value: 'Blow Moulded for Uniform Wall Thickness' },
           { label: 'Colour', value: 'As per Requirement' },
-          { label: 'Applications', value: 'Lubricant Oils, Greases, Coolants, Industrial Fluids, and Chemical Packaging' }
+          { label: 'Applications', value: 'Lubricant Oils, Greases, Coolants, Industrial Fluids, and Chemical Packaging' },
+          { label: 'Printing Process', value: 'Adhesive Labels' },
         ],
         parentCategory: 'drums-and-barrels',
         parentProduct: 'oil-grease-containers',
@@ -683,7 +702,8 @@ export const productDetailData = {
           { label: 'Material', value: 'Virgin HDPE' },
           { label: 'Molding Process', value: 'Blow Molding' },
           { label: 'Colour', value: 'As per Requirement' },
-          { label: 'Applications', value: 'Chemicals, Pharmaceutical Ingredients, Food Additives, Specialty Liquids' }
+          { label: 'Applications', value: 'Chemicals, Pharmaceutical Ingredients, Food Additives, Specialty Liquids' },
+          { label: 'Printing Process', value: 'Adhesive Labels' },
         ],
         parentCategory: 'drums-and-barrels',
         parentProduct: 'barrels',
@@ -726,7 +746,8 @@ export const productDetailData = {
           { label: 'Material', value: 'Virgin HDPE (High-Density Polyethylene)' },
           { label: 'Molding Process', value: 'Blow Moulded' },
           { label: 'Colour', value: 'As per Requirement' },
-          { label: 'Applications', value: 'Chemicals, Lubricants, Solvents, Additives' }
+          { label: 'Applications', value: 'Chemicals, Lubricants, Solvents, Additives' },
+          { label: 'Printing Process', value: 'Adhesive Labels' },
         ],
         parentCategory: 'drums-and-barrels',
         parentProduct: 'barrels',
@@ -770,7 +791,8 @@ export const productDetailData = {
           { label: 'Material', value: 'Virgin HDPE (High-Density Polyethylene)' },
           { label: 'Molding Process', value: 'Blow Moulded' },
           { label: 'Colour', value: 'As per the Requirement' },
-          { label: 'Applications', value: 'Lubricants, Chemicals, Agrochemicals, Industrial Liquids' }
+          { label: 'Applications', value: 'Lubricants, Chemicals, Agrochemicals, Industrial Liquids' },
+          { label: 'Printing Process', value: 'Adhesive Labels' },
         ],
         parentCategory: 'drums-and-barrels',
         parentProduct: 'barrels',
@@ -813,7 +835,8 @@ export const productDetailData = {
           { label: 'Closure Type', value: 'Double Cap / Bung Type' },
           { label: 'Colour', value: 'As per Requirement' },
           { label: 'Certification', value: 'UN Approved' },
-          { label: 'Applications', value: 'Lubricants, Oils, Coolants, Industrial Fluids' }
+          { label: 'Applications', value: 'Lubricants, Oils, Coolants, Industrial Fluids' },
+          { label: 'Printing Process', value: 'Adhesive Labels' },
         ],
         parentCategory: 'drums-and-barrels',
         parentProduct: 'barrels',
@@ -864,7 +887,8 @@ export const productDetailData = {
         { label: 'Molding Process', value: 'Blow Moulded' },
         { label: 'Mouth OD', value: '45 mm' },
         { label: 'Colour', value: 'As per Requirement' },
-        { label: 'Applications', value: 'Oils, Lubricants, Agrochemicals, Industrial Fluids' }
+        { label: 'Applications', value: 'Oils, Lubricants, Agrochemicals, Industrial Fluids' },
+        { label: 'Printing Process', value: 'Adhesive Labels' },
       ],
       parentCategory: 'jerrycans-polycans',
       parentProduct: 'polycans',
@@ -911,7 +935,8 @@ export const productDetailData = {
         { label: 'Molding Process', value: 'Blow Moulded' },
         { label: 'Mouth OD', value: '58 mm' },
         { label: 'Colour', value: 'As per Requirement' },
-        { label: 'Applications', value: 'Oils, Solvents, Agrochemicals' }
+        { label: 'Applications', value: 'Oils, Solvents, Agrochemicals' },
+        { label: 'Printing Process', value: 'Adhesive Labels' },
       ],
       parentCategory: 'jerrycans-polycans',
       parentProduct: 'polycans',
@@ -952,7 +977,8 @@ export const productDetailData = {
         { label: 'Molding Process', value: 'Blow Moulded' },
         { label: 'Mouth OD', value: '58 mm' },
         { label: 'Colour', value: 'As per Requirement' },
-        { label: 'Applications', value: 'Lubricants, Chemicals, Agrochemicals' }
+        { label: 'Applications', value: 'Lubricants, Chemicals, Agrochemicals' },
+        { label: 'Printing Process', value: 'Adhesive Labels' },
       ],
       parentCategory: 'jerrycans-polycans',
       parentProduct: 'polycans',
@@ -995,7 +1021,8 @@ export const productDetailData = {
         { label: 'Molding Process', value: 'Blow Moulded' },
         { label: 'Mouth OD', value: '58 mm' },
         { label: 'Colour', value: 'As per Requirement' },
-        { label: 'Applications', value: 'Lubricants, Solvents, Agrochemicals' }
+        { label: 'Applications', value: 'Lubricants, Solvents, Agrochemicals' },
+        { label: 'Printing Process', value: 'Adhesive Labels' },
       ],
       parentCategory: 'jerrycans-polycans',
       parentProduct: 'polycans',
@@ -1039,7 +1066,8 @@ export const productDetailData = {
         { label: 'Molding Process', value: 'Extrusion Blow Molding' },
         { label: 'Mouth OD', value: '58 mm' },
         { label: 'Colour', value: 'Customisable' },
-        { label: 'Applications', value: 'Lubricants, Oils, Agrochemicals, and Industrial Fluids' }
+        { label: 'Applications', value: 'Lubricants, Oils, Agrochemicals, and Industrial Fluids' },
+        { label: 'Printing Process', value: 'Adhesive Labels' },
       ],
       parentCategory: 'jerrycans-polycans',
       parentProduct: 'polycans',
@@ -1082,7 +1110,8 @@ export const productDetailData = {
         { label: 'Molding Process', value: 'Blow Moulded' },
         { label: 'Mouth OD', value: '58 mm' },
         { label: 'Colour', value: 'As per Requirement' },
-        { label: 'Applications', value: 'Oils, Chemicals, Fertilisers' }
+        { label: 'Applications', value: 'Oils, Chemicals, Fertilisers' },
+        { label: 'Printing Process', value: 'Adhesive Labels' },
       ],
       parentCategory: 'jerrycans-polycans',
       parentProduct: 'polycans',
@@ -1125,7 +1154,8 @@ export const productDetailData = {
         { label: 'Molding Process', value: 'Blow Moulded' },
         { label: 'Mouth OD', value: '58 mm' },
         { label: 'Colour', value: 'As per Requirement' },
-        { label: 'Certification', value: 'UN-Certified Options Available' }
+        { label: 'Certification', value: 'UN-Certified Options Available' },
+        { label: 'Printing Process', value: 'Adhesive Labels' },
       ],
       parentCategory: 'jerrycans-polycans',
       parentProduct: 'polycans',
@@ -1173,7 +1203,8 @@ export const productDetailData = {
         { label: 'Mouth Opening', value: '37 mm' },
         { label: 'Cap Type', value: 'Screw Cap / Seal Cap' },
         { label: 'Colour', value: 'As per the Requirement' },
-        { label: 'Applications', value: 'Oils, Chemicals, Fertilisers, Cleaning Liquids' }
+        { label: 'Applications', value: 'Oils, Chemicals, Fertilisers, Cleaning Liquids' },
+        { label: 'Printing Process', value: 'Adhesive Labels' },
       ],
       parentCategory: 'jerrycans-polycans',
       parentProduct: 'hdpe-jerrycans',
@@ -1219,7 +1250,8 @@ export const productDetailData = {
         { label: 'Mouth Opening', value: '37 mm' },
         { label: 'Cap Type', value: 'Screw Cap / Seal Cap' },
         { label: 'Colour', value: 'As Per Requirement' },
-        { label: 'Applications', value: 'Oils, Chemicals, Lubricants, Fertilisers' }
+        { label: 'Applications', value: 'Oils, Chemicals, Lubricants, Fertilisers' },
+        { label: 'Printing Process', value: 'Adhesive Labels' },
       ],
       parentCategory: 'jerrycans-polycans',
       parentProduct: 'hdpe-jerrycans',
@@ -1262,7 +1294,8 @@ export const productDetailData = {
         { label: 'Mouth Opening / OD', value: '37 mm' },
         { label: 'Cap Type', value: 'Screw Cap / Seal Cap' },
         { label: 'Colour', value: 'As per the Requirement' },
-        { label: 'Applications', value: 'Lubricants, Chemicals, Industrial Oils' }
+        { label: 'Applications', value: 'Lubricants, Chemicals, Industrial Oils' },
+        { label: 'Printing Process', value: 'Adhesive Labels' },
       ],
       parentCategory: 'jerrycans-polycans',
       parentProduct: 'hdpe-jerrycans',
@@ -1305,7 +1338,8 @@ export const productDetailData = {
         { label: 'Mouth OD', value: '37 mm' },
         { label: 'Cap Type', value: 'Screw / Tamper-Evident Cap' },
         { label: 'Colour', value: 'As per Requirement (e.g., Gold, Blue, Grey)' },
-        { label: 'Applications', value: 'Automotive Oils, Lubricants, Coolants' }
+        { label: 'Applications', value: 'Automotive Oils, Lubricants, Coolants' },
+        { label: 'Printing Process', value: 'Adhesive Labels' },
       ],
       parentCategory: 'jerrycans-polycans',
       parentProduct: 'hdpe-jerrycans',
@@ -1349,6 +1383,7 @@ export const productDetailData = {
         { label: 'Cap Type', value: 'Screw / Tamper-Evident Cap' },
         { label: 'Colour', value: 'As per Requirement' },
         { label: 'Applications', value: 'Automotive Oils, Coolants, Lubricants, Industrial Liquids' },
+        { label: 'Printing Process', value: 'Adhesive Labels' },
       ],
       parentCategory: 'jerrycans-polycans',
       parentProduct: 'hdpe-jerrycans',
@@ -1392,6 +1427,7 @@ export const productDetailData = {
         { label: 'Cap Type', value: 'Screw / Seal Cap' },
         { label: 'Colour', value: 'Light Blue (Standard) / Custom Colours' },
         { label: 'Applications', value: 'Oils, Lubricants, Cleaning Fluids, Industrial Liquids' },
+        { label: 'Printing Process', value: 'Adhesive Labels' },
       ],
       parentCategory: 'jerrycans-polycans',
       parentProduct: 'hdpe-jerrycans',
@@ -1438,6 +1474,7 @@ export const productDetailData = {
         { label: 'Mouth OD', value: '62 mm Straight Neck' },
         { label: 'Colour', value: 'As Per Requirement' },
         { label: 'Applications', value: 'Chemicals, Lubricants, Agrochemicals, Food Additives' },
+        { label: 'Printing Process', value: 'Adhesive Labels' },
       ],
       parentCategory: 'jerrycans-polycans',
       parentProduct: 'hdpe-jerrycans',
@@ -1482,6 +1519,7 @@ export const productDetailData = {
         { label: 'Mouth OD', value: '62 mm Cross Neck' },
         { label: 'Colour', value: 'As Per Requirement' },
         { label: 'Applications', value: 'Lubricants, Agrochemicals, Industrial Liquids' },
+        { label: 'Printing Process', value: 'Adhesive Labels' },
       ],
       parentCategory: 'jerrycans-polycans',
       parentProduct: 'hdpe-jerrycans',
@@ -1528,6 +1566,7 @@ export const productDetailData = {
         { label: 'Colour', value: 'As Per Requirement' },
         { label: 'Certification', value: 'UN-Certified Models Available' },
         { label: 'Applications', value: 'Chemicals, Hazardous Liquids, Export Packaging' },
+        { label: 'Printing Process', value: 'Adhesive Labels' },
       ],
       parentCategory: 'jerrycans-polycans',
       parentProduct: 'hdpe-jerrycans',
@@ -1574,7 +1613,8 @@ export const productDetailData = {
           { label: 'Molding Process', value: 'Injection Moulded' },
           { label: 'Closure Type', value: 'Snap-Fit / Tamper-Evident Lid' },
           { label: 'Colour', value: 'As per the Requirement' },
-          { label: 'Applications', value: 'Greases, Adhesives, Sealants' }
+          { label: 'Applications', value: 'Greases, Adhesives, Sealants' },
+          { label: 'Printing Process', value: 'Adhesive Labels' },
         ],
         parentCategory: 'plastic-buckets-and-pails',
         parentProduct: 'grease-plastic-pail-containers',
@@ -1615,7 +1655,8 @@ export const productDetailData = {
           { label: 'Molding Process', value: 'Injection Moulded' },
           { label: 'Closure Type', value: 'Snap-Fit Lid with Tamper Evidence' },
           { label: 'Colour', value: 'As per Requirement' },
-          { label: 'Applications', value: 'Greases, Adhesives, Industrial Compounds' }
+          { label: 'Applications', value: 'Greases, Adhesives, Industrial Compounds' },
+          { label: 'Printing Process', value: 'Adhesive Labels' },
         ],
         parentCategory: 'plastic-buckets-and-pails',
         parentProduct: 'grease-plastic-pail-containers',
@@ -1656,7 +1697,8 @@ export const productDetailData = {
           { label: 'Molding Process', value: 'Injection Moulded' },
           { label: 'Closure Type', value: 'Snap-Fit / Tamper-Proof Lid' },
           { label: 'Colour', value: 'As per Requirement' },
-          { label: 'Applications', value: 'Greases, Adhesives, Industrial Compounds' }
+          { label: 'Applications', value: 'Greases, Adhesives, Industrial Compounds' },
+          { label: 'Printing Process', value: 'Adhesive Labels' },
         ],
         parentCategory: 'plastic-buckets-and-pails',
         parentProduct: 'grease-plastic-pail-containers',
@@ -1697,7 +1739,8 @@ export const productDetailData = {
           { label: 'Molding Process', value: 'Injection Moulded' },
           { label: 'Closure Type', value: 'Tamper-Evident Snap Lid' },
           { label: 'Colour', value: 'As per Requirement' },
-          { label: 'Applications', value: 'Greases, Adhesives, Industrial Compounds' }
+          { label: 'Applications', value: 'Greases, Adhesives, Industrial Compounds' },
+          { label: 'Printing Process', value: 'Adhesive Labels' },
         ],
         parentCategory: 'plastic-buckets-and-pails',
         parentProduct: 'grease-plastic-pail-containers',
@@ -1738,7 +1781,8 @@ export const productDetailData = {
           { label: 'Molding Process', value: 'Injection Moulded' },
           { label: 'Closure', value: 'Snap-Fit Lid' },
           { label: 'Colour', value: 'As per Requirement' },
-          { label: 'Applications', value: 'Greases, Adhesives, Sealants' }
+          { label: 'Applications', value: 'Greases, Adhesives, Sealants' },
+          { label: 'Printing Process', value: 'Adhesive Labels' },
         ],
         parentCategory: 'plastic-buckets-and-pails',
         parentProduct: 'grease-plastic-pail-containers',
@@ -1779,7 +1823,8 @@ export const productDetailData = {
           { label: 'Molding Process', value: 'Injection Moulded' },
           { label: 'Closure Type', value: 'Tamper-Evident Snap Lid' },
           { label: 'Colour', value: 'As per the Requirement' },
-          { label: 'Applications', value: 'Greases, Adhesives, Compounds' }
+          { label: 'Applications', value: 'Greases, Adhesives, Compounds' },
+          { label: 'Printing Process', value: 'Adhesive Labels' },
         ],
         parentCategory: 'plastic-buckets-and-pails',
         parentProduct: 'grease-plastic-pail-containers',
@@ -1820,7 +1865,8 @@ export const productDetailData = {
           { label: 'Molding Process', value: 'Injection Moulded' },
           { label: 'Closure Type', value: 'Snap-Fit / Tamper-Evident Lid' },
           { label: 'Colour', value: 'As per the Requirement' },
-          { label: 'Applications', value: 'Greases, Adhesives, Industrial Compounds' }
+          { label: 'Applications', value: 'Greases, Adhesives, Industrial Compounds' },
+          { label: 'Printing Process', value: 'Adhesive Labels' },
         ],
         parentCategory: 'plastic-buckets-and-pails',
         parentProduct: 'grease-plastic-pail-containers',
@@ -1861,7 +1907,8 @@ export const productDetailData = {
           { label: 'Molding Process', value: 'Injection Moulded' },
           { label: 'Closure Type', value: 'Snap-Fit / Tamper-Evident Lid' },
           { label: 'Colour', value: 'As per Requirement' },
-          { label: 'Applications', value: 'Greases, Adhesives, Industrial Compounds' }
+          { label: 'Applications', value: 'Greases, Adhesives, Industrial Compounds' },
+          { label: 'Printing Process', value: 'Adhesive Labels' },
         ],
         parentCategory: 'plastic-buckets-and-pails',
         parentProduct: 'grease-plastic-pail-containers',
@@ -1902,7 +1949,8 @@ export const productDetailData = {
           { label: 'Molding Process', value: 'Injection Moulded' },
           { label: 'Closure Type', value: 'Tamper-Evident Lid with Handle' },
           { label: 'Colour', value: 'As per Requirement' },
-          { label: 'Applications', value: 'Greases, Adhesives, Industrial Pastes' }
+          { label: 'Applications', value: 'Greases, Adhesives, Industrial Pastes' },
+          { label: 'Printing Process', value: 'Adhesive Labels' },
         ],
         parentCategory: 'plastic-buckets-and-pails',
         parentProduct: 'grease-plastic-pail-containers',
@@ -1943,7 +1991,8 @@ export const productDetailData = {
           { label: 'Molding Process', value: 'Injection Moulded' },
           { label: 'Closure Type', value: 'Tamper-Evident Lid with Handle' },
           { label: 'Colour', value: 'As per Requirement' },
-          { label: 'Applications', value: 'Industrial Greases, Adhesives, Semi-Solid Compounds' }
+          { label: 'Applications', value: 'Industrial Greases, Adhesives, Semi-Solid Compounds' },
+          { label: 'Printing Process', value: 'Adhesive Labels' },
         ],
         parentCategory: 'plastic-buckets-and-pails',
         parentProduct: 'grease-plastic-pail-containers',
@@ -1987,7 +2036,8 @@ export const productDetailData = {
           { label: 'Molding Process', value: 'Injection Moulded' },
           { label: 'Closure Type', value: 'Tamper-Evident Lid with Handle' },
           { label: 'Colour', value: 'As per Requirement' },
-          { label: 'Applications', value: 'Engine Oils, Lubricants, Hydraulic Fluids' }
+          { label: 'Applications', value: 'Engine Oils, Lubricants, Hydraulic Fluids' },
+          { label: 'Printing Process', value: 'Adhesive Labels' },
         ],
         parentCategory: 'plastic-buckets-and-pails',
         parentProduct: 'lubricant-oil-pail-buckets',
@@ -2029,7 +2079,8 @@ export const productDetailData = {
           { label: 'Molding Process', value: 'Injection Moulded' },
           { label: 'Closure Type', value: 'Tamper-Evident Lid with Handle' },
           { label: 'Colour', value: 'As per Requirement (Multi Colour Screen and HTL Label Printing Available)' },
-          { label: 'Applications', value: 'Lubricants, Hydraulic Fluids, Industrial Oils' }
+          { label: 'Applications', value: 'Lubricants, Hydraulic Fluids, Industrial Oils' },
+          { label: 'Printing Process', value: 'Adhesive Labels' },
         ],
         parentCategory: 'plastic-buckets-and-pails',
         parentProduct: 'lubricant-oil-pail-buckets',
@@ -2071,7 +2122,8 @@ export const productDetailData = {
           { label: 'Molding Process', value: 'Injection Moulded' },
           { label: 'Closure Type', value: 'Tamper-Evident Lid with Handle' },
           { label: 'Colour', value: 'As per the Requirement (Multi Colour Screen and HTL Label Printing Available)' },
-          { label: 'Applications', value: 'Lubricants, Engine Oils, Hydraulic Fluids' }
+          { label: 'Applications', value: 'Lubricants, Engine Oils, Hydraulic Fluids' },
+          { label: 'Printing Process', value: 'Adhesive Labels' },
         ],
         parentCategory: 'plastic-buckets-and-pails',
         parentProduct: 'lubricant-oil-pail-buckets',
@@ -2113,7 +2165,8 @@ export const productDetailData = {
           { label: 'Molding Process', value: 'Injection Moulded' },
           { label: 'Closure Type', value: 'Tamper-Evident Lid with Handle' },
           { label: 'Colour', value: 'As per Requirement (Multi Colour Screen and HTL Label Printing Available)' },
-          { label: 'Applications', value: 'Lubricants, Engine Oils, Greases, Industrial Fluids' }
+          { label: 'Applications', value: 'Lubricants, Engine Oils, Greases, Industrial Fluids' },
+          { label: 'Printing Process', value: 'Adhesive Labels' },
         ],
         parentCategory: 'plastic-buckets-and-pails',
         parentProduct: 'lubricant-oil-pail-buckets',
@@ -2154,7 +2207,8 @@ export const productDetailData = {
           { label: 'Molding Process', value: 'Injection Moulded' },
           { label: 'Closure Type', value: 'Tamper-Evident Lid with Handle' },
           { label: 'Colour', value: 'As per Requirement (Multi Colour Screen and HTL Label Printing Available)' },
-          { label: 'Applications', value: 'Engine Oils, Lubricants, Hydraulic Fluids, Adhesives' }
+          { label: 'Applications', value: 'Engine Oils, Lubricants, Hydraulic Fluids, Adhesives' },
+          { label: 'Printing Process', value: 'Adhesive Labels' },
         ],
         parentCategory: 'plastic-buckets-and-pails',
         parentProduct: 'lubricant-oil-pail-buckets',
@@ -2196,7 +2250,8 @@ export const productDetailData = {
           { label: 'Molding Process', value: 'Injection Moulded' },
           { label: 'Closure Type', value: 'Tamper-Evident Lid with Handle' },
           { label: 'Colour', value: 'As per Requirement (Multi Colour Screen and HTL Label Printing Available)' },
-          { label: 'Applications', value: 'Industrial Oils, Lubricants, Adhesives, Export Packaging' }
+          { label: 'Applications', value: 'Industrial Oils, Lubricants, Adhesives, Export Packaging' },
+          { label: 'Printing Process', value: 'Adhesive Labels' },
         ],
         parentCategory: 'plastic-buckets-and-pails',
         parentProduct: 'lubricant-oil-pail-buckets',
@@ -2371,7 +2426,8 @@ export const productDetailData = {
         { label: 'Material', value: 'PP (Polypropylene – Food Grade)' },
         { label: 'Molding Process', value: 'Injection Moulded' },
         { label: 'Colour', value: 'As Per Requirement' },
-        { label: 'Applications', value: 'Sweets, Desserts, Confectionery, Snacks' }
+        { label: 'Applications', value: 'Sweets, Desserts, Confectionery, Snacks' },
+        { label: 'Printing Process', value: 'Adhesive Labels' },
       ],
       parentCategory: 'food-packaging',
       idealRange: {
@@ -2436,7 +2492,8 @@ export const productDetailData = {
         { label: 'Material', value: 'PP (Polypropylene – Food Grade)' },
         { label: 'Molding Process', value: 'Injection Moulded' },
         { label: 'Colour', value: 'As Per Requirement' },
-        { label: 'Applications', value: 'Sweets, Bakery Items, Catering Packs, Food Storage' }
+        { label: 'Applications', value: 'Sweets, Bakery Items, Catering Packs, Food Storage' },
+        { label: 'Printing Process', value: 'Adhesive Labels' },
       ],
       parentCategory: 'food-packaging',
       idealRange: {
@@ -2500,7 +2557,8 @@ export const productDetailData = {
         { label: 'Material', value: 'PP (Polypropylene – Food Grade)' },
         { label: 'Molding Process', value: 'Injection Moulded' },
         { label: 'Colour', value: 'As Per Requirement' },
-        { label: 'Applications', value: 'Cakes, Pastries, Desserts, Bakery Packaging' }
+        { label: 'Applications', value: 'Cakes, Pastries, Desserts, Bakery Packaging' },
+        { label: 'Printing Process', value: 'Adhesive Labels' },
       ],
       parentCategory: 'food-packaging',
       idealRange: {
@@ -2565,7 +2623,8 @@ export const productDetailData = {
         { label: 'Material', value: 'PP (Polypropylene – Food Grade)' },
         { label: 'Molding Process', value: 'Injection Moulded' },
         { label: 'Colour', value: 'Customizable / As Per Requirement' },
-        { label: 'Applications', value: 'Shrikhand, Dairy Desserts, Sweets, Food Packaging' }
+        { label: 'Applications', value: 'Shrikhand, Dairy Desserts, Sweets, Food Packaging' },
+        { label: 'Printing Process', value: 'Adhesive Labels' },
       ],
       parentCategory: 'food-packaging',
       idealRange: {
@@ -2637,7 +2696,8 @@ export const productDetailData = {
         // { label: 'Weight', value: '1.5 kg' },
         { label: 'Dimensions (OD)', value: '471 × 378 × 165 mm' },
         { label: 'Colour', value: 'As per Requirement' },
-        { label: 'Applications', value: 'Milk Packets, Bottles, Dairy Distribution, Cold Storage Handling' }
+        { label: 'Applications', value: 'Milk Packets, Bottles, Dairy Distribution, Cold Storage Handling' },
+        { label: 'Printing Process', value: 'Adhesive Labels' },
       ],
       parentCategory: 'crates',
       idealRange: {
@@ -2704,7 +2764,8 @@ export const productDetailData = {
         // { label: 'Weight', value: '1.5 KG' },
         { label: 'Dimensions (OD)', value: '463 × 289 × 190 mm' },
         { label: 'Colour', value: 'As per Requirement' },
-        { label: 'Applications', value: 'Vegetables, Fruits, Agro Produce Transport & Storage' }
+        { label: 'Applications', value: 'Vegetables, Fruits, Agro Produce Transport & Storage' },
+        { label: 'Printing Process', value: 'Adhesive Labels' },
       ],
       parentCategory: 'crates',
       idealRange: {
@@ -2776,7 +2837,8 @@ export const productDetailData = {
           { label: 'Mouth Type', value: 'Narrow Neck with Tamper-Evident Closure' },
           { label: 'Colour', value: 'As per Requirement (Custom Colours & Printing Available)' },
           { label: 'Printing Options', value: 'Screen Printing' },
-          { label: 'Applications', value: 'Lubricants, Agrochemicals, Pharmaceuticals, Industrial Chemicals, Laboratory Solutions' }
+          { label: 'Applications', value: 'Lubricants, Agrochemicals, Pharmaceuticals, Industrial Chemicals, Laboratory Solutions' },
+          { label: 'Printing Process', value: 'Adhesive Labels' },
         ],
         parentCategory: 'small-bottles-containers',
         parentProduct: 'small-bottles',
@@ -2820,7 +2882,8 @@ export const productDetailData = {
           { label: 'Closure Type', value: 'Screw Cap / Plug Seal Cap' },
           { label: 'Colour', value: 'As per Requirement (Multi-Colour Printing Available)' },
           { label: 'Printing Options', value: 'Screen Printing' },
-          { label: 'Applications', value: 'Lubricants, Adhesives, Food Powders, Pharmaceuticals, Agro Products' }
+          { label: 'Applications', value: 'Lubricants, Adhesives, Food Powders, Pharmaceuticals, Agro Products' },
+          { label: 'Printing Process', value: 'Adhesive Labels' },
         ],
         parentCategory: 'small-bottles-containers',
         parentProduct: 'small-bottles',
@@ -2865,7 +2928,8 @@ export const productDetailData = {
           { label: 'Mouth OD', value: '35 / 36 mm (standard agro neck)' },
           { label: 'Colour', value: 'As per requirement (custom colours & printing available)' },
           { label: 'Printing / Labelling', value: 'Screen printing' },
-          { label: 'Applications', value: 'Pesticides, Insecticides, Fertilizers, Agro Formulations' }
+          { label: 'Applications', value: 'Pesticides, Insecticides, Fertilizers, Agro Formulations' },
+          { label: 'Printing Process', value: 'Adhesive Labels' },
         ],
         parentCategory: 'small-bottles-containers',
         parentProduct: 'multipurpose-containers',
@@ -2888,7 +2952,7 @@ export const productDetailData = {
           }
         ]
       },
-      /* Removed per client request — duplicate/unwanted pages.
+      /* Archived — split into separate 'cosmetics-bottle' and 'thinner-bottle' products below.
       'thinner-cosmetics-bottles': {
         title: 'THINNER & COSMETICS BOTTLE',
         subtitle: 'HDPE Bottles for Thinner Liquids and Personal-Care Formulations.',
@@ -2933,6 +2997,94 @@ export const productDetailData = {
           }
         ]
       },
+      */
+      'cosmetics-bottle': {
+        title: 'COSMETICS BOTTLE',
+        subtitle: 'HDPE Bottles for Cosmetic Lotions and Personal-Care Liquids',
+        description: 'Packaging plays an important role in how cosmetic and personal-care products are stored, handled, and presented. BMRAJ cosmetics bottles are available in multiple capacities to accommodate different packaging quantities. Colour options and screen printing help align bottle appearance with product branding and packaging requirements.',
+        images: [
+          '/product-details/multipurpose-containers/thinner-cosmetics-bottles/thinner&cosmetics1.webp',
+          '/product-details/multipurpose-containers/thinner-cosmetics-bottles/thinner&cosmetics.webp',
+        ],
+        technicalSpecification: {
+          description: 'BMRAJ cosmetics bottles offer multiple capacity options, HDPE construction, and customisation choices for cosmetic and personal-care liquid packaging.'
+        },
+        specifications: [
+          { label: 'Capacity', value: '100 ml, 250 ml, 500 ml, 1000 ml' },
+          { label: 'Material', value: 'HDPE (High-Density Polyethylene)' },
+          { label: 'Molding Process', value: 'Blow Moulded' },
+          { label: 'Typical Weight', value: '~30–130 g (varies by capacity and neck finish)' },
+          { label: 'Mouth OD', value: '35 / 52 mm' },
+          { label: 'Colour', value: 'As per requirement' },
+          { label: 'Printing / Labelling', value: 'Screen printing' },
+          { label: 'Applications', value: 'Cosmetic lotions and personal-care liquids' },
+          { label: 'Printing Process', value: 'Adhesive Labels' },
+        ],
+        parentCategory: 'small-bottles-containers',
+        parentProduct: 'multipurpose-containers',
+        GlobalReachSection: {
+          title: 'Give Your Products the Right Packaging',
+          description: 'Explore bottle capacities and customisation options for your cosmetic and personal-care liquid products. Discuss your packaging requirements, colour preferences and printing needs with BMRAJ.'
+        },
+        faq: [
+          {
+            title: 'What capacities are available in BMRAJ cosmetics bottles?',
+            content: 'BMRAJ cosmetics bottles are available in 100 ml, 250 ml, 500 ml, and 1000 ml capacities for packaging cosmetic lotions and personal-care liquids to suit different product quantities and packaging needs.'
+          },
+          {
+            title: 'What material is used for BMRAJ cosmetics bottles?',
+            content: 'BMRAJ cosmetics bottles are made from High-Density Polyethylene (HDPE) using blow moulding. The material and bottle design should be assessed for compatibility with the specific cosmetic formulation being packaged.'
+          },
+          {
+            title: 'Can cosmetics bottles be customised for branding?',
+            content: 'Yes. BMRAJ cosmetics bottles offer colour customisation and screen printing options, helping businesses add product identification, branding elements, and visual details to their cosmetic and personal-care packaging.'
+          }
+        ]
+      },
+      'thinner-bottle': {
+        title: 'THINNER BOTTLE',
+        subtitle: 'HDPE Bottles for Packaging Thinner and Industrial Liquid Products',
+        description: 'Thinner bottles are used to package liquids for paints, coatings, and other industrial applications. Available in multiple capacities, BMRAJ’s HDPE bottles offer packaging options for businesses that require different volumes, bottle colours, and printing specifications. Their blow-moulded construction supports practical filling, storage and handling requirements across thinner product ranges.',
+        images: [
+          '/product-details/multipurpose-containers/thinner-cosmetics-bottles/thinner&cosmetics.webp',
+          '/product-details/multipurpose-containers/thinner-cosmetics-bottles/thinner&cosmetics1.webp',
+        ],
+        technicalSpecification: {
+          description: 'BMRAJ thinner bottles are available in different capacities, with options for colour and screen printing to suit product packaging requirements.'
+        },
+        specifications: [
+          { label: 'Capacity', value: '100 ml, 250 ml, 500 ml, 1000 ml' },
+          { label: 'Material', value: 'HDPE (High-Density Polyethylene)' },
+          { label: 'Molding Process', value: 'Blow Moulded' },
+          { label: 'Typical Weight', value: '~30–130 g (varies by capacity and neck finish)' },
+          { label: 'Mouth OD', value: '35 / 52 mm' },
+          { label: 'Colour', value: 'As per requirement' },
+          { label: 'Printing / Labelling', value: 'Screen printing' },
+          { label: 'Applications', value: 'Thinners and industrial liquid products' },
+          { label: 'Printing Process', value: 'Adhesive Labels' },
+        ],
+        parentCategory: 'small-bottles-containers',
+        parentProduct: 'multipurpose-containers',
+        GlobalReachSection: {
+          title: 'Packaging Options for Your Thinner Products',
+          description: 'From smaller packs to larger capacities, BMRAJ thinner bottles offer packaging choices for different product quantities and requirements. Discuss your preferred capacity, colour and printing needs with the team.'
+        },
+        faq: [
+          {
+            title: 'What capacities are available in BMRAJ thinner bottles?',
+            content: 'BMRAJ thinner bottles are available in 100 ml, 250 ml, 500 ml and 1000 ml capacities, allowing businesses to choose packaging sizes suited to their product range and quantity requirements.'
+          },
+          {
+            title: 'What material is used to manufacture thinner bottles?',
+            content: 'These thinner bottles are manufactured using High-Density Polyethylene (HDPE) through blow moulding. Evaluate compatibility with the specific thinner formulation before selecting storage packaging.'
+          },
+          {
+            title: 'Can thinner bottles be customised with colours and printing?',
+            content: 'Yes. BMRAJ thinner bottles can be supplied in customer-required colours, with screen printing available for product identification, branding, and packaging presentation, as required.'
+          }
+        ]
+      },
+      /* Removed per client request — duplicate/unwanted page.
       'chemical-laboratory-bottles': {
         title: 'CHEMICAL & LABORATORY BOTTLE',
         subtitle: 'Chemical-Compatible HDPE Bottles for Labs and Processing Units.',
@@ -3000,7 +3152,8 @@ export const productDetailData = {
           { label: 'Closure Type', value: 'Tamper-Evident Cap / Screw Cap' },
           { label: 'Colour', value: 'As per Requirement' },
           { label: 'Printing Options', value: 'Screen Printing / HTL Printing' },
-          { label: 'Applications', value: 'Lubricants, Oils, Coolants, Industrial Fluids' }
+          { label: 'Applications', value: 'Lubricants, Oils, Coolants, Industrial Fluids' },
+          { label: 'Printing Process', value: 'Adhesive Labels' },
         ],
         parentCategory: 'small-bottles-containers',
         parentProduct: 'containers-for-lubricants',
@@ -3043,7 +3196,8 @@ export const productDetailData = {
           { label: 'Closure Type', value: 'Screw Cap / Plug Seal Cap' },
           { label: 'Colour', value: 'As per Requirement' },
           { label: 'Printing Options', value: 'Screen Printing / HTL Printing' },
-          { label: 'Applications', value: 'Engine Oils, Automotive Lubricants, Gear Oils, Additives' }
+          { label: 'Applications', value: 'Engine Oils, Automotive Lubricants, Gear Oils, Additives' },
+          { label: 'Printing Process', value: 'Adhesive Labels' },
         ],
         parentCategory: 'small-bottles-containers',
         parentProduct: 'containers-for-lubricants',
@@ -3086,7 +3240,8 @@ export const productDetailData = {
           { label: 'Closure Type', value: 'Screw Cap / Tamper-Evident Cap' },
           { label: 'Colour', value: 'As per Requirement' },
           { label: 'Printing Options', value: 'Screen Printing / HTL Printing' },
-          { label: 'Applications', value: 'Engine Oils, Gear Oils, Hydraulic Oils, Additives' }
+          { label: 'Applications', value: 'Engine Oils, Gear Oils, Hydraulic Oils, Additives' },
+          { label: 'Printing Process', value: 'Adhesive Labels' },
         ],
         parentCategory: 'small-bottles-containers',
         parentProduct: 'containers-for-lubricants',
@@ -3186,7 +3341,8 @@ export const productDetailData = {
           { label: 'Weight', value: '68 gms' },
           { label: 'Colour', value: 'As per Requirement' },
           { label: 'Mouth OD', value: '38 mm' },
-          { label: 'Applications', value: 'Edible Oil, Lubricants, Food Packaging, Industrial Fluids' }
+          { label: 'Applications', value: 'Edible Oil, Lubricants, Food Packaging, Industrial Fluids' },
+          { label: 'Printing Process', value: 'Adhesive Labels' },
         ],
         parentCategory: 'pet-bottles-preforms',
         parentProduct: 'pet-bottles',
@@ -3257,7 +3413,8 @@ export const productDetailData = {
           { label: 'Cap', value: 'Available' },
           { label: 'Wad', value: 'Available' },
           { label: 'Blowing Bottle', value: 'Available' },
-          { label: 'Applications', value: 'Agriculture, Water, Juice, Edible Oil, FMCG Bottles & Jars' }
+          { label: 'Applications', value: 'Agriculture, Water, Juice, Edible Oil, FMCG Bottles & Jars' },
+          { label: 'Printing Process', value: 'Adhesive Labels' },
         ],
         parentCategory: 'pet-bottles-preforms',
         parentProduct: 'preforms',
@@ -3302,6 +3459,7 @@ export const productDetailData = {
           { label: 'Colour', value: 'As per Requirement' },
           { label: 'Mouth OD', value: '38 mm' },
           { label: 'Applications', value: 'Lubricant, Edible Oil, Beverages, Food, FMCG, and Homecare Packaging' },
+          { label: 'Printing Process', value: 'Adhesive Labels' },
         ],
         parentCategory: 'pet-bottles-preforms',
         parentProduct: 'preforms',
@@ -3345,6 +3503,7 @@ export const productDetailData = {
           { label: 'Preform Colour', value: 'As per Customer Requirement' },
           { label: 'Preform Weight', value: '50.00 ± 0.3 gm' },
           { label: 'Preform Height', value: '130.00 ± 1 mm' },
+          { label: 'Printing Process', value: 'Adhesive Labels' },
         ],
         parentCategory: 'pet-bottles-preforms',
         parentProduct: 'preforms',
@@ -3391,7 +3550,8 @@ export const productDetailData = {
           { label: 'Neck OD with Thread', value: '24.10 ± 0.1 mm' },
           { label: 'Colour', value: 'As per Requirement' },
           { label: 'Closure Compatibility', value: 'ROPP Caps' },
-          { label: 'Applications', value: 'For liquor' }
+          { label: 'Applications', value: 'For liquor' },
+          { label: 'Printing Process', value: 'Adhesive Labels' },
         ],
         parentCategory: 'pet-bottles-preforms',
         parentProduct: 'preforms',
@@ -3439,7 +3599,8 @@ export const productDetailData = {
           { label: 'Neck OD with Thread', value: '24.10 ± 0.1 mm' },
           { label: 'Colour', value: 'As per the requirement' },
           { label: 'Closure Compatibility', value: 'ROPP Caps' },
-          { label: 'Applications', value: 'For liquor' }
+          { label: 'Applications', value: 'For liquor' },
+          { label: 'Printing Process', value: 'Adhesive Labels' },
         ],
         parentCategory: 'pet-bottles-preforms',
         parentProduct: 'preforms',
@@ -3488,7 +3649,8 @@ export const productDetailData = {
         { label: 'Material', value: 'HDPE (Cap & Plug)' },
         { label: 'Molding Process', value: 'Injection Moulded' },
         { label: 'Colour', value: 'As per Requirement' },
-        { label: 'Applications', value: 'Chemical Drums, Lubricant Drums, Export Packaging' }
+        { label: 'Applications', value: 'Chemical Drums, Lubricant Drums, Export Packaging' },
+        { label: 'Printing Process', value: 'Adhesive Labels' },
       ],
       parentCategory: 'blow-molding-accessories',
       idealRange: {
@@ -3569,7 +3731,8 @@ export const productDetailData = {
         { label: 'Material', value: 'HDPE & LD' },
         { label: 'Molding Process', value: 'Injection Moulded' },
         { label: 'Colour', value: 'As per the Requirement' },
-        { label: 'Applications', value: 'Bottles, Containers, Lubricants, Agrochemicals' }
+        { label: 'Applications', value: 'Bottles, Containers, Lubricants, Agrochemicals' },
+        { label: 'Printing Process', value: 'Adhesive Labels' },
       ],
       parentCategory: 'blow-molding-accessories',
       idealRange: {
@@ -3641,7 +3804,8 @@ export const productDetailData = {
         { label: 'Slitting Option', value: 'Available' },
         { label: 'Wad Option', value: 'As per Requirement' },
         { label: 'Colour', value: 'As per Requirement' },
-        { label: 'Applications', value: 'Syrup Bottles, FMCG Packaging, Beverage Containers, Pharma Bottles, Liquid Packaging' }
+        { label: 'Applications', value: 'Syrup Bottles, FMCG Packaging, Beverage Containers, Pharma Bottles, Liquid Packaging' },
+        { label: 'Printing Process', value: 'Adhesive Labels' },
       ],
       parentCategory: 'blow-molding-accessories',
       GlobalReachSection: {
@@ -3684,7 +3848,8 @@ export const productDetailData = {
         { label: 'Spout Flower Bottom OD', value: '45.50 ± 0.1 mm' },
         { label: 'Colour', value: 'As per the requirement' },
         { label: 'Fitment Type', value: 'Bucket Lid Fitment' },
-        { label: 'Applications', value: 'Paint Buckets, Lubricant Pails, Chemical Containers, Adhesive Packaging' }
+        { label: 'Applications', value: 'Paint Buckets, Lubricant Pails, Chemical Containers, Adhesive Packaging' },
+        { label: 'Printing Process', value: 'Adhesive Labels' },
       ],
       parentCategory: 'blow-molding-accessories',
       GlobalReachSection: {
@@ -3733,7 +3898,8 @@ export const productDetailData = {
         { label: 'Cap Height', value: '24.50 ± 0.1 mm' },
         { label: 'Wad Option', value: 'Available' },
         { label: 'Colour', value: 'As per Requirement' },
-        { label: 'Applications', value: 'Agrochemical Bottles, Pesticide Containers, Fertilizer Packaging, Industrial Liquid Bottles' }
+        { label: 'Applications', value: 'Agrochemical Bottles, Pesticide Containers, Fertilizer Packaging, Industrial Liquid Bottles' },
+        { label: 'Printing Process', value: 'Adhesive Labels' },
       ],
       parentCategory: 'blow-molding-accessories',
       GlobalReachSection: {
@@ -3772,7 +3938,8 @@ export const productDetailData = {
         { label: 'Material', value: 'HDPE Cap + Metal Clamp' },
         { label: 'Molding Process', value: 'Injection Moulded' },
         { label: 'Colour', value: 'As per Requirement' },
-        { label: 'Applications', value: 'Drums, Chemical Packaging' }
+        { label: 'Applications', value: 'Drums, Chemical Packaging' },
+        { label: 'Printing Process', value: 'Adhesive Labels' },
       ],
       parentCategory: 'blow-molding-accessories',
       idealRange: {
@@ -3837,7 +4004,8 @@ export const productDetailData = {
         { label: 'Material', value: 'HDPE Cap + Metal and Plastic Clamp Available ' },
         { label: 'Molding Process', value: 'Injection Moulded' },
         { label: 'Colour', value: 'As per Requirement' },
-        { label: 'Applications', value: 'Industrial Chemicals, Open-Top Containers' }
+        { label: 'Applications', value: 'Industrial Chemicals, Open-Top Containers' },
+        { label: 'Printing Process', value: 'Adhesive Labels' },
       ],
       parentCategory: 'blow-molding-accessories',
       idealRange: {
@@ -3902,7 +4070,8 @@ export const productDetailData = {
         { label: 'Bung Material', value: 'PP (Polypropylene)' },
         { label: 'Ring Material', value: 'LLDPE (Linear Low-Density Polyethylene)' },
         { label: 'Cap Outer Diameter', value: '55 mm' },
-        { label: 'Application', value: '210 Litre Industrial Drums' }
+        { label: 'Application', value: '210 Litre Industrial Drums' },
+        { label: 'Printing Process', value: 'Adhesive Labels' },
       ],
       parentCategory: 'blow-molding-accessories',
       GlobalReachSection: {
@@ -4009,7 +4178,8 @@ export const productDetailData = {
         { label: 'Material', value: 'HDPE Cap + Metal Clamp' },
         { label: 'Molding Process', value: 'Injection Moulded' },
         { label: 'Colour', value: 'As per Requirement' },
-        { label: 'Applications', value: 'Industrial Drums, Chemical Packaging, Open-Top Drum Closures' }
+        { label: 'Applications', value: 'Industrial Drums, Chemical Packaging, Open-Top Drum Closures' },
+        { label: 'Printing Process', value: 'Adhesive Labels' },
       ],
       parentCategory: 'blow-molding-accessories',
       idealRange: {
@@ -4137,7 +4307,8 @@ export const productDetailData = {
         { label: 'Material', value: 'HDPE' },
         { label: 'Molding Process', value: 'Injection Moulded' },
         { label: 'Colour', value: 'As per the Requirement' },
-        { label: 'Applications', value: 'Jerrycans, Containers, Bottles, Industrial Packaging' }
+        { label: 'Applications', value: 'Jerrycans, Containers, Bottles, Industrial Packaging' },
+        { label: 'Printing Process', value: 'Adhesive Labels' },
       ],
       parentCategory: 'blow-molding-accessories',
       idealRange: {
@@ -4207,7 +4378,8 @@ export const productDetailData = {
         { label: 'Material', value: 'PP (Polypropylene)' },
         { label: 'Cap Orifice', value: '3 mm & 5 mm Available' },
         { label: 'Cap Finish', value: 'Matt & Gloss Available' },
-        { label: 'Metalization', value: 'Available' }
+        { label: 'Metalization', value: 'Available' },
+        { label: 'Printing Process', value: 'Adhesive Labels' },
       ],
       parentCategory: 'cosmetic-caps',
       GlobalReachSection: {
@@ -4248,7 +4420,8 @@ export const productDetailData = {
         { label: 'Material', value: 'PP (Polypropylene)' },
         { label: 'Cap Orifice', value: '3 mm & 5 mm Available' },
         { label: 'Cap Finish', value: 'Matt & Gloss Available' },
-        { label: 'Metalization', value: 'Available' }
+        { label: 'Metalization', value: 'Available' },
+        { label: 'Printing Process', value: 'Adhesive Labels' },
       ],
       parentCategory: 'cosmetic-caps',
       GlobalReachSection: {
@@ -4292,7 +4465,8 @@ export const productDetailData = {
         { label: 'Material', value: 'PP (Polypropylene)' },
         { label: 'Cap Orifice', value: '3 mm & 5 mm Available' },
         { label: 'Cap Finish', value: 'Matt & Gloss Available' },
-        { label: 'Metalization', value: 'Available' }
+        { label: 'Metalization', value: 'Available' },
+        { label: 'Printing Process', value: 'Adhesive Labels' },
       ],
       parentCategory: 'cosmetic-caps',
       GlobalReachSection: {
@@ -4346,7 +4520,8 @@ export const productDetailData = {
         { label: 'Seal Lock', value: 'Available' },
         { label: 'Printing', value: 'Available' },
         { label: 'Export Pallet Loading (1200 x 800 mm)', value: '8 + 8 (16 Units/Pallet)' },
-        { label: 'Applications', value: 'Pharma' }
+        { label: 'Applications', value: 'Pharma' },
+        { label: 'Printing Process', value: 'Adhesive Labels' },
       ],
       parentCategory: 'pharma',
       idealRange: {

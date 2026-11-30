@@ -70,12 +70,12 @@ const packagingData = [
   },
   {
     id: 8,
-    title: "Blow Molding Accessories",
-    slug: "blow-molding-accessories",
-    image: "/product-image/Blow-moulding-accesories-01.png",
+    title: "Pharma",
+    slug: "pharma",
+    image: "/product-details/medipack/medipack3-removebg.png",
     bgColor: "#E1BEE7",
     description:
-      "High-quality caps, plugs, handles, and clamps, engineered to complement our blow-moulded packaging solutions.",
+      "Tamper-evident, export-ready HDPE containers engineered for secure bulk storage and transport of pharmaceutical materials.",
   },
 ];
 

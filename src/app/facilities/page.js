@@ -135,6 +135,7 @@ const facilityHighlightsData = {
     'Location: Silvassa, Dadra & Nagar Haveli',
     'Production Area: 35,000+ sq. ft. dedicated manufacturing space',
     'Installed Capacity: Over 1 million plastic units produced per month',
+    'Material Processed: 7,500+ MT of plastic resin every year',
     'Processes: Blow Moulding, Injection Moulding, Printing & Finishing, QA Testing, Assembly',
     'Certifications: ISO 9001:2015, MSME ZED Gold Certified, UN-Approved Packaging',
     'Client Base: Supplying to Indian and international OEMs, exporters, and manufacturing units',

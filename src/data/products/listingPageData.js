@@ -374,7 +374,7 @@ export const productListingData = {
           id: 1,
           title: 'Liner Type Drum',
           slug: 'liner-type-drum',
-          imageUrl: '/listing/barrels/liner-type-drum.png',
+          imageUrl: '/product-details/barrels/liner-type-drum/Liner-type-drum1.png',
           capacity: '210 Liters',
           material: 'HDPE',
           features: ['Liner Compatible', 'Chemical Resistant', 'UN Certified']
@@ -821,7 +821,7 @@ export const productListingData = {
           material: 'HDPE',
           features: ['Chemical Resistant', 'Leak-Proof', 'Secure Sealing']
         },
-        // Removed per client request — duplicate/unwanted pages.
+        // Archived — split into separate 'cosmetics-bottle' and 'thinner-bottle' products below.
         // {
         //   id: 2,
         //   title: 'Thinner & Cosmetics Bottles',
@@ -831,6 +831,7 @@ export const productListingData = {
         //   material: 'HDPE',
         //   features: ['Chemical Resistant', 'Durable', 'Easy Handling']
         // },
+        // Removed per client request — duplicate/unwanted page.
         // {
         //   id: 3,
         //   title: 'Chemical & Laboratory Bottles',
@@ -839,7 +840,25 @@ export const productListingData = {
         //   capacity: 'Various',
         //   material: 'HDPE',
         //   features: ['Chemical Resistant', 'Precision Sealing', 'Laboratory Grade']
-        // }
+        // },
+        {
+          id: 4,
+          title: 'Cosmetics Bottle',
+          slug: 'cosmetics-bottle',
+          imageUrl: '/product-details/multipurpose-containers/thinner-cosmetics-bottles/thinner&cosmetics1.webp',
+          capacity: '100 ml, 250 ml, 500 ml, 1000 ml',
+          material: 'HDPE',
+          features: ['Multiple Capacities', 'Custom Colours', 'Screen Printing']
+        },
+        {
+          id: 5,
+          title: 'Thinner Bottle',
+          slug: 'thinner-bottle',
+          imageUrl: '/product-details/multipurpose-containers/thinner-cosmetics-bottles/thinner&cosmetics.webp',
+          capacity: '100 ml, 250 ml, 500 ml, 1000 ml',
+          material: 'HDPE',
+          features: ['Multiple Capacities', 'Custom Colours', 'Screen Printing']
+        }
       ],
       relatedProducts: [
         { name: 'Small Bottles (HDPE / PET)', slug: 'small-bottles' },

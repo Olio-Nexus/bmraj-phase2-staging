@@ -117,25 +117,45 @@ export default function HeroSection() {
       </div>
       <section className='floatText moving-text bg-[#EDEDDE] overflow-hidden py-4 w-full'>
         <div className="inline-flex gap-8 animate-scroll whitespace-nowrap text-sm md:text-base lg:text-lg font-semibold text-[#5D686599]">
-          <span>Injection Molding</span>
-          <span>•</span>
-          <span>Blow Molding</span>
+          <span>Drums & Barrels</span>
           <span>•</span>
           <span>Jerrycans & Polycans</span>
           <span>•</span>
-          <span>Drums  & Barrels</span>
+          <span>Buckets & Pails</span>
           <span>•</span>
-          <span>Small Bottles</span>
+          <span>Bottles & PET</span>
           <span>•</span>
-          <span>Injection Molding</span>
+          <span>Food Packaging</span>
           <span>•</span>
-          <span>Blow Molding</span>
+          <span>Caps & Closures</span>
+          <span>•</span>
+          <span>Blow Moulding</span>
+          <span>•</span>
+          <span>Injection Moulding</span>
+          <span>•</span>
+          <span>IML & Printing</span>
+          <span>•</span>
+          <span>Custom Moulding</span>
+          <span>•</span>
+          <span>Drums & Barrels</span>
           <span>•</span>
           <span>Jerrycans & Polycans</span>
           <span>•</span>
-          <span>Drums  & Barrels</span>
+          <span>Buckets & Pails</span>
           <span>•</span>
-          <span>Small Bottles</span>
+          <span>Bottles & PET</span>
+          <span>•</span>
+          <span>Food Packaging</span>
+          <span>•</span>
+          <span>Caps & Closures</span>
+          <span>•</span>
+          <span>Blow Moulding</span>
+          <span>•</span>
+          <span>Injection Moulding</span>
+          <span>•</span>
+          <span>IML & Printing</span>
+          <span>•</span>
+          <span>Custom Moulding</span>
           <span>•</span>
         </div>
       </section>

@@ -143,7 +143,7 @@ export const ProductWithCategories = [
     {
       id: 3,
       name: "Small Bottles & Containers",
-      productCount: 6,
+      productCount: 8,
       icon: "bottles",
       description: "Small bottles and containers for various packaging needs.",
       image: "/product-image/Small-bottles-containers-01.png",
@@ -162,9 +162,12 @@ export const ProductWithCategories = [
           slug: "multipurpose-containers",
           products: [
             { name: "Pesticides & Insecticides Bottles", slug: "pesticides-insecticides-bottles" },
-            // Removed per client request — duplicates/unwanted page.
+            // Archived — split into separate "Cosmetics Bottle" and "Thinner Bottle" below.
             // { name: "Thinner & Cosmetics Bottles", slug: "thinner-cosmetics-bottles" },
+            // Removed per client request — duplicates/unwanted page.
             // { name: "Chemical & Laboratory Bottles", slug: "chemical-laboratory-bottles" },
+            { name: "Cosmetics Bottle", slug: "cosmetics-bottle" },
+            { name: "Thinner Bottle", slug: "thinner-bottle" },
           ],
         },
         {
