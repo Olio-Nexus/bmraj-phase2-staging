@@ -133,7 +133,7 @@ const facilityHighlightsData = {
     'Our integrated manufacturing plant in Silvassa, Dadra & Nagar Haveli, is equipped for precision, scale, and compliance. We’ve engineered our infrastructure to meet the needs of both high-volume production and custom prototyping.',
   highlights: [
     'Location: Silvassa, Dadra & Nagar Haveli',
-    'Production Area: 35,000+ sq. ft. dedicated manufacturing space',
+    'Production Area: 60,000+ sq. ft. dedicated manufacturing space',
     'Installed Capacity: Over 1 million plastic units produced per month',
     'Material Processed: 7,500+ MT of plastic resin every year',
     'Processes: Blow Moulding, Injection Moulding, Printing & Finishing, QA Testing, Assembly',

@@ -197,13 +197,13 @@ export const ProductWithCategories = [
             // Removed per client request — duplicates/unwanted page.
             // { name: "Pesticides Bottles (100 ML – 1 LTR)", slug: "pesticides-bottles-100ml-250ml-500ml-1ltr" },
             { name: "1 LTR Oil Jar", slug: "1-ltr-oil-jar" },
+            { name: "PET Preform for Agro Bottles", slug: "pet-preform-agro-bottles" },
           ],
         },
         {
           title: "Preforms (PET)",
           slug: "preforms",
           products: [
-            { name: "PET Preform for Agro Bottles", slug: "pet-preform-agro-bottles" },
             { name: "1 LTR Preform for Oil Bottle", slug: "1-ltr-preform-oil-bottle" },
             { name: "ROPP Preform 90 ml", slug: "ropp-preform-90-ml" },
             { name: "ROPP Preform 180 ml", slug: "ropp-preform-180-ml" },
