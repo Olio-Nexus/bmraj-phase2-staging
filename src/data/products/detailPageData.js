@@ -2509,9 +2509,11 @@ export const productDetailData = {
         { label: 'Capacity', value: '400 gms (Customizable)' },
         { label: 'Material', value: 'PP (Polypropylene – Food Grade)' },
         { label: 'Molding Process', value: 'Injection Moulded' },
-        { label: 'Printing Process', value: 'In Mould Labeling (IML)' },
+        // Superseded by the Printing Options row below.
+        // { label: 'Printing Process', value: 'In Mould Labeling (IML)' },
         { label: 'Colour', value: 'As Per Requirement' },
-        { label: 'Applications', value: 'Dahi (Curd), Yogurt, Dairy Desserts, Lassi' }
+        { label: 'Applications', value: 'Dahi (Curd), Yogurt, Dairy Desserts, Lassi' },
+        { label: 'Printing Options', value: 'Heat Transfer Label' },
       ],
       parentCategory: 'food-packaging',
       idealRange: {
@@ -4292,7 +4294,9 @@ export const productDetailData = {
         { label: 'Ring Material', value: 'LLDPE (Linear Low-Density Polyethylene)' },
         { label: 'Cap Outer Diameter', value: '55 mm' },
         { label: 'Application', value: '210 Litre Industrial Drums' },
-        { label: 'Printing Process', value: 'Adhesive Labels' },
+        // Superseded by the Adhesive Labels row below.
+        // { label: 'Printing Process', value: 'Adhesive Labels' },
+        { label: 'Adhesive Labels (on request)', value: 'Available' },
       ],
       parentCategory: 'blow-molding-accessories',
       GlobalReachSection: {
