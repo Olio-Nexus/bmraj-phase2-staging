@@ -3197,9 +3197,13 @@ export const productDetailData = {
           { label: 'Typical Weight', value: '~30–130 g (varies by capacity and neck finish)' },
           { label: 'Mouth OD', value: '35 / 52 mm' },
           { label: 'Colour', value: 'As per requirement' },
-          { label: 'Printing / Labelling', value: 'Screen printing' },
+          // Superseded by the Printing Options / Adhesive Labels rows below.
+          // { label: 'Printing / Labelling', value: 'Screen printing' },
           { label: 'Applications', value: 'Cosmetic lotions and personal-care liquids' },
-          { label: 'Printing Process', value: 'Adhesive Labels' },
+          // Superseded by the Printing Options / Adhesive Labels rows below.
+          // { label: 'Printing Process', value: 'Adhesive Labels' },
+          { label: 'Printing Options', value: 'Screen Printing' },
+          { label: 'Adhesive Labels (on request)', value: 'Available' },
         ],
         parentCategory: 'small-bottles-containers',
         parentProduct: 'multipurpose-containers',
@@ -3240,9 +3244,13 @@ export const productDetailData = {
           { label: 'Typical Weight', value: '~30–130 g (varies by capacity and neck finish)' },
           { label: 'Mouth OD', value: '35 / 52 mm' },
           { label: 'Colour', value: 'As per requirement' },
-          { label: 'Printing / Labelling', value: 'Screen printing' },
+          // Superseded by the Printing Options / Adhesive Labels rows below.
+          // { label: 'Printing / Labelling', value: 'Screen printing' },
           { label: 'Applications', value: 'Thinners and industrial liquid products' },
-          { label: 'Printing Process', value: 'Adhesive Labels' },
+          // Superseded by the Printing Options / Adhesive Labels rows below.
+          // { label: 'Printing Process', value: 'Adhesive Labels' },
+          { label: 'Printing Options', value: 'Screen Printing' },
+          { label: 'Adhesive Labels (on request)', value: 'Available' },
         ],
         parentCategory: 'small-bottles-containers',
         parentProduct: 'multipurpose-containers',
@@ -3702,7 +3710,8 @@ export const productDetailData = {
           { label: 'Preform Colour', value: 'As per Customer Requirement' },
           { label: 'Preform Weight', value: '50.00 ± 0.3 gm' },
           { label: 'Preform Height', value: '130.00 ± 1 mm' },
-          { label: 'Printing Process', value: 'Adhesive Labels' },
+          // Printing and adhesive labels both marked "-" in the client sheet; row kept for reference.
+          // { label: 'Printing Process', value: 'Adhesive Labels' },
         ],
         parentCategory: 'pet-bottles-preforms',
         parentProduct: 'preforms',
