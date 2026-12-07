@@ -3101,7 +3101,8 @@ export const productDetailData = {
           { label: 'Typical Weight', value: '~30 – 130 gms (varies by capacity & neck finish)' },
           { label: 'Mouth OD', value: '35 / 36 mm (standard agro neck)' },
           { label: 'Colour', value: 'As per requirement (custom colours & printing available)' },
-          { label: 'Printing / Labelling', value: 'Screen printing' },
+          // Superseded by the Printing Options / Adhesive Labels rows below.
+          // { label: 'Printing / Labelling', value: 'Screen printing' },
           { label: 'Applications', value: 'Pesticides, Insecticides, Fertilizers, Agro Formulations' },
           // Superseded by the Printing Options / Adhesive Labels rows below.
           // { label: 'Printing Process', value: 'Adhesive Labels' },
@@ -3150,7 +3151,8 @@ export const productDetailData = {
           { label: 'Typical Weight', value: '~30 – 130 gms (varies by capacity & neck finish)' },
           { label: 'Mouth OD', value: '35 / 52 mm' },
           { label: 'Colour', value: 'As per requirement (custom colours & printing available)' },
-          { label: 'Printing / Labelling', value: 'Screen printing' },
+          // Superseded by the Printing Options / Adhesive Labels rows below.
+          // { label: 'Printing / Labelling', value: 'Screen printing' },
           { label: 'Applications', value: 'Thinners, Solvents, Cosmetic Lotions, Personal-Care Liquids' },
           { label: 'Printing Options', value: 'Screen Printing' },
           { label: 'Adhesive Labels (on request)', value: 'Available' },
@@ -3284,7 +3286,8 @@ export const productDetailData = {
           { label: 'Typical Weight', value: '~30 – 130 gms (varies by capacity & neck finish)' },
           { label: 'Mouth OD', value: 'Standard lab-compatible neck finishes (varies by model)' },
           { label: 'Colour', value: 'As per requirement (custom colours & printing available)' },
-          { label: 'Printing / Labelling', value: 'Screen printing, HTL; Batch/Lot Marking Available' },
+          // Superseded by the Printing Options / Adhesive Labels rows below.
+          // { label: 'Printing / Labelling', value: 'Screen printing, HTL; Batch/Lot Marking Available' },
           { label: 'Applications', value: 'Laboratory Reagents, Solvents, Samples, And Industrial Chemical Storage' },
           { label: 'Printing Options', value: 'Screen Printing' },
           { label: 'Adhesive Labels (on request)', value: 'Available' },
@@ -4732,7 +4735,8 @@ export const productDetailData = {
         { label: 'Capacity', value: '35 kg (Storage)' },
         { label: 'Colour', value: 'As Per Requirement' },
         { label: 'Seal Lock', value: 'Available' },
-        { label: 'Printing', value: 'Available' },
+        // Superseded by the Printing Options / Adhesive Labels rows below.
+        // { label: 'Printing', value: 'Available' },
         { label: 'Export Pallet Loading (1200 x 800 mm)', value: '8 + 8 (16 Units/Pallet)' },
         { label: 'Applications', value: 'Pharma' },
         // Superseded by the Printing Options / Adhesive Labels rows below.
